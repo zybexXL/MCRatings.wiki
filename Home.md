@@ -1,1 +1,265 @@
-Welcome to the MCRatings wiki!
+
+# MCRatings User Guide
+
+<img align="right" src="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MCRatings.png">
+
+[Features](#Features)<br>
+[Requirements](#Requirements)<br>
+[Installation and updates](#Installation-and-updates)<br>
+[Quick Start](#Quick-Start)<br>
+[Configuration](#Configuration)<br>
+[How to use MCRatings](#How-to-use-MCRatings)<br>
+[UI elements](#UI-elements)<br>
+[Keyboard and mouse shortcuts](#keyboard-and-mouse-shortcuts)<br>
+<br>
+[Screenshots](https://github.com/zybexXL/MCRatings/wiki/Screenshots)<br>
+[Download](https://github.com/zybexXL/MCRatings/releases/latest)<br>
+
+<br>
+
+Features
+------
+
+**MCRatings** is a companion tool for JRiver Media Center to help tag a movie collection. It retrieves IMDb, Metacritic and Rotten Tomatoes movie ratings, along with other movie metadata such as Actors, Director, Studios, etc from Open Movie Database (OMDb). You can decide what changes to keep/skip, and which JRiver fields to update.
+
+This is what **MCRatings** can do for you:
+
+- Gets movie metadata from OMDb including IMDb Rating, Rotten Tomatoes and Metacritic scores ...
+- ... Actors, Director, Writers, Awards, Plot, Website... and a few more!
+- Uses IMDb ID if available (tt number), or movie Title/Year otherwise.
+- Automagically extracts movie title/year from your filenames and folders.
+- Uses the JRiver API to load and update movie tags, so there's no need to mess with Sidecar XMLs.
+- Mapping of which JRiver fields to use and which ones to allow overwrite
+- Easily revert changes to a movie field, movie row, or entire column of data
+- Lets you easily review new and changed movie metadata before committing it to Jriver.
+- Very functional UI with search/filtering/sort, batch update, click-to-open IMDb page and movie folder, etc.
+- Color coding of changed fields and fields with new information; review of new vs previous value
+- Easter eggs!
+
+<br>
+
+Requirements  
+-------------
+- .NET Framework 4.6.2 or above (Windows 10 should have it by default)
+- JRiver MediaCenter must be installed on same PC (client or server)
+- OMDb API key (free or otherwise) - get it from [here](http://www.omdbapi.com/apikey.aspx)
+
+**MCRatings** was developed and tested alongside Jriver MC 24 on Windows 10.
+
+JRiver does not need to be running when you start **MCRatings**. If it's not running **MCRatings** will start it (as a hidden process). For practical purposes we recommend you run both applications simultaneously.
+
+<br>
+
+Installation and updates  
+----------
+**MCRatings** does not have an installer - just download the latest release and run it directly. You can copy the executable to any folder and create a shortcut to it on your desktop, or just pin it to the Taskbar.
+
+**MCRatings** will automatically check for new versions at startup and notify you if a new release if available. To update to the latest version, open the About window (big "**?**" on the lower right) and press the "Update" button. It's a quick and seamless process and you'll be running the new version in no time.  
+
+<br>
+
+Quick Start
+------
+1. Backup your JRiver library.
+2. Go back to step 1 and really do it this time.  
+3. Start MCRatings - at first run time, the [Settings UI](#Configuration) will automatically open
+   * Check the MCRatings<->JRiver field mapping. For any fields marked RED you need to:
+     * create the missing fields in JRiver (with type = string)
+     * disable them if you are not interested in the information they provide.  
+   * Register for an [OMDb Key](http://www.omdbapi.com/apikey.aspx) and enter it on "OMDb API Keys"
+   * Save Settings
+4. Select a JRiver Playlist to load
+5. Select a few movies and click "Get OMDb Info"
+6. Review the info downloaded from OMDb and save it to your JRiver DB using "Save to JRiver"
+7. Rejoice that you now have a whole lot of metadata per movie in your collection and enjoy it!
+
+<br>
+
+Configuration
+------------  
+
+The Settings panel allows you to control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can enable/disable each field individually and specify if overwrite is allowed on each field. Other configuration settings for **MCRatings** can also be found here.
+
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings.png" width="400px" ALIGN="right" />
+
+**Field mapping Table**   
+
+The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and Jriver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info (coming from TMDb) and the new MCRatings/OMDb data.
+
+If a given field name is RED, it means that it doesn't exist in JRiver. You have three options to handle this issue:
+- Specify a different field name (one that already exists in JRiver)
+- Create a new field in JRiver to hold this data (Tools->Options->Library & Folders->Manage Library Fields->Add New Field). Note that the JRiver field data type should be set to 'string'  
+- Disable this field - the associated data won't be written to JRiver
+
+**Overwrite checkbox** - check to allow overwriting of existing field values with new data coming from OMDb. Uncheck to prevent overwrites on this field (updates only empty fields)
+
+**Enabled checkbox** - Enable or disable fields you want or don't want to use. Disabled fields are removed from the main UI grid.
+
+**Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding OMDb movie info by title/year.
+
+**OMDb API Keys** - Please supply one (or more) OMDb key(s) in the *"OMDb API Keys"* field
+
+**Reset** - Reset all mappings back to default 
+
+
+<br>
+
+How to use MCRatings
+------------
+
+When starting **MCRatings** for the first time, the [Configuration](#Configuration) UI will automatically open. After configuring the JRiver fields to use and getting an [OMDb API Key](http://www.omdbapi.com/apikey.aspx), you're ready to start using **MCRatings**.
+
+On the top left of **MCRatings'** window you can see a drop-down selector with a list of your JRiver Playlists. Only playlists containing Movies are shown, i.e., only files tagged as *[Media Sub Type = Movie]* will be loaded.
+
+Select a playlist from the list and load it. **MCRatings** will fill in the table with the current movie information from JRiver.
+
+<br>
+
+**The yellow columns - IMDbID, File Title and FYear**
+
+These three columns with yellow background are special as they can be manually edited:
+- "File Title" and "FYear" (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb.
+- "IMDbID" is editable, but is also mapped to a JRiver DB field.
+
+When getting movie information from OMDb, **MCRatings** will try to find a matching movie:
+- If IMDbID is filled in, it will be used to find a unique match - this is the most accurate option;
+- Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info;
+- If File Title/FYear is completely wrong, you also have the option to use the current JRiver Title/Year by checking the "Use JRiver Title/Year" checkbox.
+- In the worst case, where a search by movie title and year does not return success you can supply directly its IMDb ID.
+
+<br>
+
+**Selecting movies to process**
+
+You can select which movies to process before clicking on *"Get Movie Info"*. If you don't select any row, only the currently highlighted row will be processed. There are many ways to select/unselect rows:
+- using the checkbox at the beginning of each row (toggles)
+- hitting SPACE on top of the row (toggles)
+- clicking on a first row, then SHIFT+LeftClick on a second row selects all rows in between.
+- dragging the mouse from one row to another while pressing **left mouse button** will select the rows
+- dragging the mouse from one row to another while pressing **right mouse button** will unselect the rows
+- using the Context Menu (right click on table) to select/unselect based on different criteria
+- using [shortcut keys](#keyboard-and-mouse-shortcuts)
+
+<br>
+
+**Updating and reviewing movie info**
+
+After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb and get the info. **MCRatings** caches OMDb query results for a few days to reduce server load, improve response time, and prevent rapid OMDb key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
+
+**MCRatings** will update each selected movie with the information fetched from OMDb. Cell colors will be updated to highlight any changes:
+
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/ChangeColors.png" width="300px" ALIGN="right" />
+
+- green background indicates that the field was previously blank and now has a value (new)
+- orange background indicates that the previously existing value was overwritten with a new value (change)
+- fields which are disabled in settings will not get any update
+- fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved
+- if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
+
+You can personalize cell colors by selecting the *"Change Colors"* option of the context menu.
+
+Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison.
+
+You can opt to revert any change using the context menu options. Right-click over a cell, column or row and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
+
+<br>
+
+**Saving updated info to JRiver**
+
+You can see on the top right the number of changed movies that will be written to JRiver DB. If you click this *"xx changed movies"* label, **MCRatings** will apply a filter to show only the changed movies.
+
+Press *"Save to JRiver"* once you are satisfied with the changes. Note that this button **does not** require selection of rows; all changed rows will be sent to JRiver.
+
+PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **MCRatings**. JRiver does NOT use the IMDb ID to find movie metadata which sometimes results in the download of the wrong movie, overwriting previously good information with bad one (including a wrong IMDb ID). This can be difficult to detect. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.  
+
+<br>
+
+
+UI Elements  
+----------
+
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png|alt=GetMovieInfo]]
+
+Here's a list of elements on **MCRatings** main window and their function, from top left to bottom right:
+
+UI Element | Description
+--- | ---
+Settings | opens the configuration UI
+Reconnect | reconnects to JRiver and refreshes Playlists. Does not change currently loaded playlist
+Select JRiver playlist | select the JRiver playlist you want to load
+Load | loads the selected JRiver playlist
+Use JR Title/Year| use JRiver title/year instead of filename derived values for OMDb queries
+Allow overwrite | master overwrite control, only empty cells are updated if this is unchecked
+Get OMDb Info | loads the metadata from OMDb for the selected/highlighted movie(s)
+Changed movies | shows count of updated movies. Click to enable filter and show only the updated movies
+Save to JRiver | saves all the updated data to JRiver DB (green/orange cells)
+Search box | type to search or filter the list, ENTER to jump to next match<br>Fields included in search are: Title, Year, IMDbID, Actors and Director
+Filter | if set only rows that match the text on the search box will be displayed
+View only selected (XX) | if set only the selected rows will be visible. (XX) is the number of selected rows.
+Status | important info about the current state of the application / new version available
+About | program information, and "check for update" button. You can update to a new version here, when available.
+
+Press the *"Reconnect to JRiver"* button if JRiver crashes and you want to reconnect without losing your unsaved work on **MCRatings**. Also useful to refresh Playlists if you decide to create a Playlist in JRiver and you need it on **MCRatings** immediately.
+
+<br>
+
+**Context menu**
+
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/ContextMenu.png" width="400px" ALIGN="right" />
+
+On the context menu, accessible through **right click** over the grid, you'll find options to:
+
+* **Select rows using different criteria**  
+  * movies with/without a valid IMDb ID  
+  * movies which are currently missing ALL ratings
+  * movies with mismatched File Title/Year and JRiver Title/Year
+  * movies with mismatched File Title/Year and JRiver Title/Year (plus/minus 1 year)
+  * added today or in the last 3 / 5 / 7 / 30 days
+* **Select all changed or unchanged cells** (after Get OMDb Info)  
+* **Revert changes to field / specific row(s) / column / all**
+* **Change colors**  
+
+
+<br>
+
+Keyboard and mouse shortcuts  
+------
+
+**Keyboard shortcuts**  
+
+Key | Action
+--- | --- 
+ALT-G | get OMDb Info
+ALT-S | save to JRiver
+ALT-O | toggle "allow overwrite"
+ALT-T | toggle "use JR Title/Year"
+ALT-F | toggle "Filter"
+ALT-V | toggle "View only selected"
+ALT-L | [re]load Playlist
+ALT-F4 | interlude
+SPACE | selects/un-selects highlighted row.  
+CTRL-A | select all rows
+CTRL-Z | de-select all rows 
+CTRL-C | copy current cell contents (last clicked cell)
+CTRL-V | paste into current cell (only for yellow/editable cells)
+CTRL-F | jumps to the search box.  
+F3 | find next match.  
+
+<br>
+
+**Mouse shortcuts**  
+
+Mouse | Action
+--- | --- 
+Left click and drag | select range of rows
+Right click and drag | un-select range of rows
+Double-click | copy cell contents to clipboard
+Click column header | sort rows ascending / descending 
+Drag column header | move column to a new position
+SHIFT + left click drag | un-select range of rows
+CTRL + click on IMDbID field | opens IMDb page with that ID
+CTRL + click on filename | opens folder where filename is located
+click any row; SHIFT+click other row | select range of rows
+
+<br>
+<br>
