@@ -1,7 +1,8 @@
 
 # MCRatings User Guide
 
-<img align="right" src="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MCRatings.png">
+<img align="right" src="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MCRatings.png"><p>
+*Note: MCRatings was previously called JRatings*
 
 [Features](#Features)<br>
 [Requirements](#Requirements)<br>
