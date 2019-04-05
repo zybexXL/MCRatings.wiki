@@ -81,7 +81,7 @@ Configuration
 
 The Settings panel allows you to control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can enable/disable each field individually and specify if overwrite is allowed on each field. Other configuration settings for **MCRatings** can also be found here.
 
-<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings.png" width="400px">
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings.png">
 
 **Field mapping Table**   
 
