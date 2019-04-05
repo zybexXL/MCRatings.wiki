@@ -81,7 +81,7 @@ Configuration
 
 The Settings panel allows you to control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can enable/disable each field individually and specify if overwrite is allowed on each field. Other configuration settings for **MCRatings** can also be found here.
 
-<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings.png" width="400px" ALIGN="right" />
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings.png" width="400px">
 
 **Field mapping Table**   
 
@@ -96,12 +96,13 @@ If a given field name is RED, it means that it doesn't exist in JRiver. You have
 
 **Enabled checkbox** - Enable or disable fields you want or don't want to use. Disabled fields are removed from the main UI grid.
 
+**Reset** - Reset all mappings back to default 
+
 **Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding OMDb movie info by title/year.
 
 **OMDb API Keys** - Please supply one (or more) OMDb key(s) in the *"OMDb API Keys"* field
 
-**Reset** - Reset all mappings back to default 
-
+**Fast playlist loading** - Check this option to make MCRatings start faster. When checked, MCRatings will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a consequence, the playlist dropdown in MCRatings will not show the number of movies for each playlist.
 
 <br>
 
