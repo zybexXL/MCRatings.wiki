@@ -102,7 +102,7 @@ If a given field name is RED, it means that it doesn't exist in JRiver. You have
 
 **OMDb API Keys** - Please supply one (or more) OMDb key(s) in the *"OMDb API Keys"* field
 
-**Fast playlist loading** - Check this option to make MCRatings start faster. When checked, MCRatings will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a consequence, the playlist dropdown in MCRatings will not show the number of movies for each playlist.
+**Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a consequence, the playlist dropdown will not show the number of movies for each playlist.
 
 <br>
 
