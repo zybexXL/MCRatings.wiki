@@ -260,7 +260,7 @@ Drag column header | move column to a new position
 SHIFT + left click drag | un-select range of rows
 CTRL + click on IMDbID field | opens IMDb page with that ID
 CTRL + click on filename | opens folder where filename is located
-click any row; SHIFT+click other row | select range of rows
+Click any row; SHIFT+click other row | select range of rows
 
 <br>
 <br>
