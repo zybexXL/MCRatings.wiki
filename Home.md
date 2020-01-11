@@ -1,3 +1,4 @@
+_This wiki is currently being updated for v2.0. Please check back later!_
 
 # MCRatings User Guide
 
