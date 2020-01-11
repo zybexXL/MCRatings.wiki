@@ -13,8 +13,8 @@
 
 ## Settings  
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings.png|alt=Settings]]
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings.png|alt=Settings]]
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings1.png|alt=Settings]]
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png|alt=Settings]]
 
 ## Movie cards
 
