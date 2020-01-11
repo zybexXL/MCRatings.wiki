@@ -9,12 +9,12 @@
 
 ## Context Menu  
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/ContextMenu.png|alt=ContextMenu]]
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/ContextMenu.png|alt=ContextMenu|width=500px]]
 
 ## Settings  
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings1.png|alt=Settings]]
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png|alt=Settings]]
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings1.png|alt=Settings|width=500px]]
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png|alt=Settings|width=500px]]
 
 ## Movie cards
 
