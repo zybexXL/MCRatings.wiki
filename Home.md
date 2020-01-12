@@ -67,12 +67,12 @@ Quick Start
    * Check the MCRatings<->JRiver field mapping. For any fields marked RED you need to *either*:
      * create the missing fields in JRiver (with type = string)
      * disable them if you are not interested in the information they provide.  
-   * Register for an [OMDb Key](http://www.omdbapi.com/apikey.aspx) and enter it on "OMDb API Keys"
-   * Register for a [TMDb Key](http://www.themoviedb.org/settings/api) and enter it on "TMDb API Keys"
+   * Register for an [OMDb Key](http://www.omdbapi.com/apikey.aspx) and enter it on *"OMDb API Keys"*
+   * Register for a [TMDb Key](http://www.themoviedb.org/settings/api) and enter it on *"TMDb API Keys"*
    * Save Settings
 4. Select a JRiver Playlist to load
-5. Select a few movies and click "Get Movie Info"
-6. Review the info downloaded and save it to your JRiver DB using "Save to JRiver"
+5. Select a few movies and click *"Get Movie Info"*
+6. Review the info downloaded and save it to your JRiver DB using *"Save to JRiver"*
 7. Rejoice that you now have a whole lot of metadata per movie in your collection and enjoy it!
 
 <br>
@@ -188,7 +188,7 @@ These three columns with yellow background are special as they can be manually e
 When getting movie information from OMDb/TMDb, **MCRatings** will try to find a matching movie:
 - If IMDbID is filled in, it will be used to find a unique match - this is the most accurate option;
 - Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info. **MCRatings** will use either OMDb or TMDb to search for the movie depending on the Preferred setting for the "Title" field in Settings.
-- If File Title/FYear is completely wrong, you also have the option to use the current JRiver Title/Year by checking the "Use JRiver Title/Year" checkbox.
+- If File Title/FYear is completely wrong, you also have the option to use the current JRiver Title/Year by checking the *"Use JRiver Title/Year"* checkbox.
 - In the worst case, where a search by movie title and year does not return success you can just manually enter the correct IMDb ID.
 
 Field values are updated from the Preferred source (TMDb/OMDb) selected in Settings for each field. When a field exists in both sources and the Preferred source returns an empty value, the value from the second source is used.
@@ -262,8 +262,6 @@ Filter | if set only rows that match the text on the search box will be displaye
 View only selected (XX) | if set only the selected rows will be visible. (XX) is the number of selected rows.
 Status | important info about the current state of the application / new version available
 About | program information, and "check for update" button. You can update to a new version here, when available.
-
-Press the *"Reconnect to JRiver"* button if JRiver crashes and you want to reconnect without losing your unsaved work on **MCRatings**. Also useful to refresh Playlists if you decide to create a Playlist in JRiver and you need it on **MCRatings** immediately.
 
 <br>
 
