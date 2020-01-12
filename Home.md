@@ -221,7 +221,7 @@ After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to con
 - green background indicates that the field was previously blank and now has a value (new)
 - orange background indicates that the previously existing value was overwritten with a new value (change)
 - green text indicates the the current value is the same as returned from OMDb/TMDb (confirmed)
-- blue text indicates that OMDB/TMDb both returned a blank value, but the field currently contains some text (unconfirmed)
+- blue text indicates that both OMDB and TMDb returned a blank value, but the field already contains some text (unconfirmed)
 - fields which are disabled in settings will not get any update
 - fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved
 - if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
