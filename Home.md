@@ -166,8 +166,6 @@ Click on each color item to select a new color.
 
 <br>
 
-<br>
-
 How to use MCRatings
 ------------
 
