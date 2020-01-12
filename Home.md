@@ -64,7 +64,7 @@ Quick Start
 1. Backup your JRiver library.
 2. Go back to step 1 and really do it this time.  
 3. Start MCRatings - at first run time, the [Settings UI](#Configuration) will automatically open
-   * Check the MCRatings<->JRiver field mapping. For any fields marked RED you need to:
+   * Check the MCRatings<->JRiver field mapping. For any fields marked RED you need to *either*:
      * create the missing fields in JRiver (with type = string)
      * disable them if you are not interested in the information they provide.  
    * Register for an [OMDb Key](http://www.omdbapi.com/apikey.aspx) and enter it on "OMDb API Keys"
@@ -98,7 +98,7 @@ Here you can enter API keys for OMDb and TMDb and set other API and MCRatings se
 
 **Max number of Actors, Writers, Directors, etc** - limits the corresponding lists to the chosen value. For instance, it will only get 5 top-billed actors instead of the full list, which might have 50 entries.
 
-**TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, of enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others.
+**TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, or enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others.
 
 **Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a side-effect, the playlist drop-down will not show the number of movies for each playlist.
 
