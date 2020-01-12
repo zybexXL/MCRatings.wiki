@@ -257,7 +257,7 @@ Allow overwrite | master overwrite control, only empty cells are updated if this
 Get Movie Info | loads the metadata from OMDb/TMDb for the selected/highlighted movie(s)
 Changed movies | shows count of updated movies. Click to enable filter and show only the updated movies
 Save to JRiver | saves all the updated data to JRiver DB (green/orange cells)
-Search box | type to search or filter the list, ENTER to jump to next match<br>Fields included in search are: Title, Year, IMDbID, Actors and Director
+Search box | type to search or filter the list, ENTER to jump to next match<br>Fields included in search are: Title, Original Title, Year, IMDbID, Keywords, Series, Actors and Director
 Filter | if set only rows that match the text on the search box will be displayed
 View only selected (XX) | if set only the selected rows will be visible. (XX) is the number of selected rows.
 Status | important info about the current state of the application / new version available
