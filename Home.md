@@ -1,5 +1,3 @@
-_This wiki is currently being updated for v2.0. Please check back later!_
-
 # MCRatings User Guide
 
 <img align="right" src="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MCRatings.png"><p>
@@ -22,12 +20,12 @@ _This wiki is currently being updated for v2.0. Please check back later!_
 Features
 ------
 
-**MCRatings** is a companion tool for JRiver Media Center to help tag a movie collection. It retrieves IMDb, **TMDb,** Metacritic and Rotten Tomatoes movie ratings, along with other movie metadata such as Actors, Director, Studios, etc from Open Movie Database (OMDb) **and The Movie Database (TMdB)**. You can decide what changes to keep/skip, and which JRiver fields to update.
+**MCRatings** is a companion tool for JRiver Media Center to help tag a movie collection. It retrieves IMDb, TMDb, Metacritic and Rotten Tomatoes movie ratings, along with other movie metadata such as Actors, Director, Studios, Tagline, etc from Open Movie Database (OMDb) and The Movie Database (TMdB). You can decide what changes to keep/skip, and which JRiver fields to update.
 
 This is what **MCRatings** can do for you:
 
-- Gets movie metadata including IMDb Rating, Rotten Tomatoes **, TMdB** and Metacritic scores ...
-- ... Actors, Director, Writers, Awards, Plot, **Tagline, Trailers,** Website... and a few more!
+- Gets movie metadata including IMDb Rating, TMDb, Rotten Tomatoes, Metacritic scores ...
+- ... Actors, Director, Writers, Awards, Plot, Tagline, Trailer, Website... and a few more!
 - Uses IMDb ID if available (tt number), or movie Title/Year otherwise.
 - Automagically extracts movie title/year from your filenames and folders.
 - Uses the JRiver API to load and update movie tags, so there's no need to mess with Sidecar XMLs.
@@ -45,9 +43,9 @@ Requirements
 - .NET Framework 4.6.2 or above (Windows 10 should have it by default)
 - JRiver MediaCenter must be installed on same PC (client or server)
 - OMDb API key (free or otherwise) - get it from [here](http://www.omdbapi.com/apikey.aspx)
-- **TMDb API key (free) - get it from [here](http://www.themoviedb.org/settings/api)**
+- TMDb API key (free) - get it from [here](http://www.themoviedb.org/settings/api) (you may need to register a TMDb account first)
 
-**MCRatings** was developed and tested alongside Jriver MC 24 **,25 and 26** on Windows 10.
+**MCRatings** was developed and tested alongside Jriver MC 24, 25 and 26 on Windows 10.
 
 JRiver does not need to be running when you start **MCRatings**. If it's not running **MCRatings** will start it (as a hidden process). For practical purposes we recommend you run both applications simultaneously.
 
@@ -70,10 +68,10 @@ Quick Start
      * create the missing fields in JRiver (with type = string)
      * disable them if you are not interested in the information they provide.  
    * Register for an [OMDb Key](http://www.omdbapi.com/apikey.aspx) and enter it on "OMDb API Keys"
-   * **Register for a [TMDb Key]( http://www.themoviedb.org/settings/api) and enter it on "TMDb API Keys"**
+   * Register for a [TMDb Key](http://www.themoviedb.org/settings/api) and enter it on "TMDb API Keys"
    * Save Settings
 4. Select a JRiver Playlist to load
-5. Select a few movies and click **"Get Movie Info"**
+5. Select a few movies and click "Get Movie Info"
 6. Review the info downloaded and save it to your JRiver DB using "Save to JRiver"
 7. Rejoice that you now have a whole lot of metadata per movie in your collection and enjoy it!
 
@@ -84,43 +82,98 @@ Configuration
 
 The Settings panel allows you to control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can enable/disable each field individually and specify if overwrite is allowed on each field. Other configuration settings for **MCRatings** can also be found here.
 
-<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png">
+<br>
 
-<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings1.png">
+**API Settings** 
 
-**Field mapping Table**   
+Here you can enter API keys for OMDb and TMDb and set other API and MCRatings settings:
 
-The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and Jriver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. _If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info (coming from TMDb) and the new MCRatings/OMDb data._
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings1.png" width="500px" ALIGN="left">
+
+**OMDb API Keys** - Please supply one (or more) OMDb key(s) in the *"OMDb API Keys"* field
+
+**TMDb API Keys** - Please supply one (or more) TMDb key(s) in the *"TMDb API Keys"* field
+
+**Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding movie info by title/year.
+
+**Max number of Actors, Writers, Directors, etc** - limits the corresponding lists to the chosen value. For instance, it will only get 5 top-billed actors instead of the full list, which might have 50 entries.
+
+**TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, of enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others.
+
+**Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a side-effect, the playlist drop-down will not show the number of movies for each playlist.
+
+<br>
+
+**Field mapping**   
+
+Here you can control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can also select the data-source for each field, enable/disable it, and specify if overwrite is allowed.
+
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png" width="500px" ALIGN="right">
+
+The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and Jriver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info and the new **MCRatings** data.
 
 If a given field name is RED, it means that it doesn't exist in JRiver. You have three options to handle this issue:
 - Specify a different field name (one that already exists in JRiver)
 - Create a new field in JRiver to hold this data (Tools->Options->Library & Folders->Manage Library Fields->Add New Field). Note that the JRiver field data type should be set to 'string'  
 - Disable this field - the associated data won't be written to JRiver
 
-**Overwrite checkbox** - check to allow overwriting of existing field values with new data coming from OMDb **or TMDB**. Uncheck to prevent overwrites on this field (updates only empty fields)
+**Overwrite checkbox** - check to allow overwriting of existing field values with new data coming from OMDb/TMDB. Uncheck to prevent overwrites on this field (updates only empty fields)
 
 **Enabled checkbox** - Enable or disable fields you want or don't want to use. Disabled fields are removed from the main UI grid.
 
-**Reset** - Reset all mappings back to default 
+**Reset mappings** - Resets all mappings back to default 
 
-**OMDb API Keys** - Please supply one (or more) OMDb key(s) in the *"OMDb API Keys"* field
 
-****TMDb API Keys** - Please supply one (or more) TMDb key(s) in the *"TMDb API Keys"* field**
+<br>
 
-**Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding OMDb movie info by title/year.
+**Colors**
 
-****Max number of Actors, Writers, Directors, etc** - limits the corresponding lists to the chosen value.**
+Here you can change the appearance of the movie rows and fields. You can change the colors representing selected/unselected movies, changed/unchanged/updated fields, etc.
 
-****TMDb preferred language** - Language to fetch data from TMDb. Choices are EN, FR, DE, ES, PT, CN, JP, RU and BR**
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings3.png" width="500px" align="left"/>
 
-**Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a consequence, the playlist dropdown will not show the number of movies for each playlist.
+Click on each color item to select a new color.
+
+**Reset colors** - Resets all colors back to default 
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
 
 <br>
 
 How to use MCRatings
 ------------
 
-When starting **MCRatings** for the first time, the [Configuration](#Configuration) UI will automatically open. After configuring the JRiver fields to use and getting an [OMDb API Key](http://www.omdbapi.com/apikey.aspx) **and a [TMDb API Key](http://www.themoviedb.org/settings/api)**, you're ready to start using **MCRatings**.
+When starting **MCRatings** for the first time, the [Configuration](#Configuration) UI will automatically open. After configuring which JRiver fields to use and getting an [OMDb API Key](http://www.omdbapi.com/apikey.aspx) and a [TMDb API Key](http://www.themoviedb.org/settings/api), you're ready to start using **MCRatings**.
 
 On the top left of **MCRatings'** window you can see a drop-down selector with a list of your JRiver Playlists. Only playlists containing Movies are shown, i.e., only files tagged as *[Media Sub Type = Movie]* will be loaded.
 
@@ -128,17 +181,21 @@ Select a playlist from the list and load it. **MCRatings** will fill in the tabl
 
 <br>
 
-**The yellow columns - IMDbID, File Title and FYear**
+**The yellow columns - IMDbID, File Title, FYear, Imported and Lists**
 
 These three columns with yellow background are special as they can be manually edited:
-- "File Title" and "FYear" (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb **/TMDb.**
+- "File Title" and "FYear" (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb/TMDb.
 - "IMDbID" is editable, but is also mapped to a JRiver DB field.
+- "Imported" is editable, but is also mapped to a JRiver DB field (Imported Date).
+- "Lists" contains the number of Playlists in JRiver that the movie belongs to. While you cannot edit it directly, you can COPY this field from a movie and PASTE on another - this makes the second movie belong to the same playlists as the first one.
 
-When getting movie information from OMDb **/TMDb**, **MCRatings** will try to find a matching movie:
+When getting movie information from OMDb/TMDb, **MCRatings** will try to find a matching movie:
 - If IMDbID is filled in, it will be used to find a unique match - this is the most accurate option;
-- Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info;
+- Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info. **MCRatings** will use either OMDb or TMDb to search for the movie depending on the Preferred setting for the "Title" field in Settings.
 - If File Title/FYear is completely wrong, you also have the option to use the current JRiver Title/Year by checking the "Use JRiver Title/Year" checkbox.
-- In the worst case, where a search by movie title and year does not return success you can supply directly its IMDb ID.
+- In the worst case, where a search by movie title and year does not return success you can just manually enter the correct IMDb ID.
+
+Field values are updated from the Preferred source (TMDb/OMDb) selected in Settings for each field. When a field exists in both sources and the Preferred source returns an empty value, the value from the second source is used.
 
 <br>
 
@@ -157,19 +214,17 @@ You can select which movies to process before clicking on *"Get Movie Info"*. If
 
 **Updating and reviewing movie info**
 
-After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb **/TMDb** and get the info. **MCRatings** caches OMDb query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
+After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb/TMDb and get the info. **MCRatings** caches query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
 
-**MCRatings** will update each selected movie with the information fetched from OMDb **/TMDb**. Cell colors will be updated to highlight any changes:
-
-<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/ChangeColors.png" width="300px" ALIGN="right" />
+**MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. Cell colors will be updated to highlight any changes (colors can be personalized in Settings):
 
 - green background indicates that the field was previously blank and now has a value (new)
 - orange background indicates that the previously existing value was overwritten with a new value (change)
+- green text indicates the the current value is the same as returned from OMDb/TMDb (confirmed)
+- blue text indicates that OMDB/TMDb both returned a blank value, but the field currently contains some text (unconfirmed)
 - fields which are disabled in settings will not get any update
 - fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved
 - if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
-
-You can personalize cell colors by selecting the *"Change Colors"* option of the context menu.
 
 Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison.
 
@@ -203,7 +258,7 @@ Select JRiver playlist | select the JRiver playlist you want to load
 Load | loads the selected JRiver playlist
 Use JR Title/Year| use JRiver title/year instead of filename derived values for queries
 Allow overwrite | master overwrite control, only empty cells are updated if this is unchecked
-Get Movie Info | loads the metadata from OMDb **/TMDb** for the selected/highlighted movie(s)
+Get Movie Info | loads the metadata from OMDb/TMDb for the selected/highlighted movie(s)
 Changed movies | shows count of updated movies. Click to enable filter and show only the updated movies
 Save to JRiver | saves all the updated data to JRiver DB (green/orange cells)
 Search box | type to search or filter the list, ENTER to jump to next match<br>Fields included in search are: Title, Year, IMDbID, Actors and Director
@@ -225,15 +280,17 @@ On the context menu, accessible through **right click** over the grid, you'll fi
 
 
 
-* **Select rows using different criteria**  
+* Select rows using different criteria
   * movies with/without a valid IMDb ID  
   * movies which are currently missing ALL ratings
   * movies with mismatched File Title/Year and JRiver Title/Year
   * movies with mismatched File Title/Year and JRiver Title/Year (plus/minus 1 year)
   * added today or in the last 3 / 5 / 7 / 30 days
-* **Select all changed or unchanged cells** (after Get Movie Info)  
-* **Revert changes to field / specific row(s) / column / all**
-* **Change colors**  
+  * all changed or unchanged fields (after "Get Movie Info")  
+* Revert changes to field / specific row(s) / column
+* Revert ALL changes (discard)
+* copy/paste a field value (only on yellow columns)
+* Save an URL shortcut on the movie folder pointing to the IMDB page
 
 
 <br>
@@ -245,7 +302,7 @@ Keyboard and mouse shortcuts
 
 Key | Action
 --- | --- 
-ALT-G | get OMDb Info
+ALT-G | get Movie Info
 ALT-S | save to JRiver
 ALT-O | toggle "allow overwrite"
 ALT-T | toggle "use JR Title/Year"
