@@ -187,7 +187,7 @@ These three columns with yellow background are special as they can be manually e
 
 When getting movie information from OMDb/TMDb, **MCRatings** will try to find a matching movie:
 - If IMDbID is filled in, it will be used to find a unique match - this is the most accurate option;
-- Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info. **MCRatings** will use either OMDb or TMDb to search for the movie depending on the Preferred setting for the "Title" field in Settings.
+- Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info. **MCRatings** will use either OMDb or TMDb to search for the movie depending on the Preferred setting for the **"IMDB Id"** field in Settings.
 - If File Title/FYear is completely wrong, you also have the option to use the current JRiver Title/Year by checking the *"Use JRiver Title/Year"* checkbox.
 - In the worst case, where a search by movie title and year does not return success you can just manually enter the correct IMDb ID.
 
@@ -309,7 +309,8 @@ CTRL-A | select all rows
 CTRL-Z | de-select all rows 
 CTRL-C | copy current cell contents (last clicked cell)
 CTRL-V | paste into current cell (only for yellow/editable cells)
-CTRL-F | jumps to the search box.  
+CTRL-F | jumps to the search box
+CTRL-I | open Statistics 
 F3 | find next match.  
 
 <br>
