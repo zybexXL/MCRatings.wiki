@@ -282,9 +282,9 @@ On the context menu, accessible through **right click** over the grid, you'll fi
   * movies with mismatched File Title/Year and JRiver Title/Year (plus/minus 1 year)
   * added today or in the last 3 / 5 / 7 / 30 days
   * all changed or unchanged fields (after "Get Movie Info")  
-  * with Locked fields
+  * with locked fields
   * without Poster
-  * with Poster on common folder
+  * with Poster in common folder
 * Revert changes to field / specific row(s) / column
 * Revert ALL changes (discard)
 * copy/paste a field value (only on yellow columns)
