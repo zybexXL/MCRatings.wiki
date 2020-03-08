@@ -1,13 +1,11 @@
 
 ## Main UI
 
-[![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MainUI.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/MainUI.png)<br>
-
-## Get Movie Info 
-
 [![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/GetMovieInfo.png)
 
 ## Poster Tooltips
+
+[![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MainUI.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/MainUI.png)<br>
 
 [![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterTooltip.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/PosterTooltip.png)<br>
 
@@ -35,7 +33,6 @@ With the new metadata information collected by MCRatings you can enhance your Mo
 
 [![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/yuma310.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/yuma310.png)
 
-
 ## Settings  
 
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings1.png|alt=Settings|width=500px]]
@@ -44,10 +41,10 @@ With the new metadata information collected by MCRatings you can enhance your Mo
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings4.png|alt=Settings|width=500px]]
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings5.png|alt=Settings|width=500px]]
 
-## About  
-
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/About.png|alt=About|width=500px]]
-
 ## Statistics
 
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Statistics.png|alt=Statistics|width=500px]]
+
+## About  
+
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/About.png|alt=About|width=500px]]
