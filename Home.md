@@ -24,8 +24,9 @@ Features
 
 This is what **MCRatings** can do for you:
 
-- Gets movie metadata including IMDb Rating, TMDb, Rotten Tomatoes, Metacritic scores ...
+- Get movie metadata including IMDb Rating, TMDb, Rotten Tomatoes, Metacritic scores ...
 - ... Actors, Director, Writers, Awards, Plot, Tagline, Trailer, Website... and a few more!
+- Poster selection and download, courtesy of the embedded Poster Browser
 - Uses IMDb ID if available (tt number), or movie Title/Year otherwise.
 - Automagically extracts movie title/year from your filenames and folders.
 - Uses the JRiver API to load and update movie tags, so there's no need to mess with Sidecar XMLs.
@@ -41,7 +42,7 @@ This is what **MCRatings** can do for you:
 Requirements  
 -------------
 - .NET Framework 4.6.2 or above (Windows 10 should have it by default)
-- JRiver MediaCenter must be installed on same PC (client or server)
+- JRiver MediaCenter must be installed on the same PC (client or server)
 - OMDb API key (free or otherwise) - get it from [here](http://www.omdbapi.com/apikey.aspx)
 - TMDb API key (free) - get it from [here](http://www.themoviedb.org/settings/api) (you may need to register a TMDb account first)
 
@@ -96,7 +97,7 @@ Here you can enter API keys for OMDb and TMDb and set other API and MCRatings se
 
 **Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding movie info by title/year.
 
-**Max number of Actors, Writers, Directors, etc** - limits the corresponding lists to the chosen value. For instance, it will only get 5 top-billed actors instead of the full list, which might have 50 entries.
+**Max number of Actors, Writers, Directors, etc** - limits the corresponding lists to the chosen value. For instance, it will only get 5 top-billed actors instead of the full list, which might have 50+ entries.
 
 **TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, or enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others.
 
@@ -181,8 +182,8 @@ Select a playlist from the list and load it. **MCRatings** will fill in the tabl
 
 These three columns with yellow background are special as they can be manually edited:
 - "File Title" and "FYear" (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb/TMDb.
-- "IMDbID" is editable, but is also mapped to a JRiver DB field.
-- "Imported" is editable, but is also mapped to a JRiver DB field (Imported Date).
+- "IMDbID" is editable but is also mapped to a JRiver DB field.
+- "Imported" is editable but is also mapped to a JRiver DB field (Imported Date).
 - "Lists" contains the number of Playlists in JRiver that the movie belongs to. While you cannot edit it directly, you can COPY this field from a movie and PASTE on another - this makes the second movie belong to the same playlists as the first one.
 
 When getting movie information from OMDb/TMDb, **MCRatings** will try to find a matching movie:
@@ -224,7 +225,7 @@ After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to con
 
 Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison.
 
-You can opt to revert any change using the context menu options. Right-click over a cell, column or row and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
+You can opt to revert any change using the context menu options. Right-click over a cell and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
 
 <br>
 
@@ -281,11 +282,19 @@ On the context menu, accessible through **right click** over the grid, you'll fi
   * movies with mismatched File Title/Year and JRiver Title/Year (plus/minus 1 year)
   * added today or in the last 3 / 5 / 7 / 30 days
   * all changed or unchanged fields (after "Get Movie Info")  
+  * with Locked fields
+  * without Poster
+  * with Poster on common folder
 * Revert changes to field / specific row(s) / column
 * Revert ALL changes (discard)
 * copy/paste a field value (only on yellow columns)
 * Save an URL shortcut on the movie folder pointing to the IMDB page
-
+* Poster operations
+  * Transfer to Poster Folder
+  * Transfer to Movie Folder
+  * Sync Movie and Poster Folders
+  * Rebuild JRiver thumbnails
+  * Remove Poster
 
 <br>
 
