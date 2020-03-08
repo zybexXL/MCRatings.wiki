@@ -23,7 +23,7 @@
 
 With the new metadata information collected by MCRatings you can enhance your Movie Tooltips.  
 
-[![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/JRToolTip.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/JRToolTip.png)
+[![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/JRTooltip.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/JRTooltip.png)
 
 [![Main](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/JRiverCard.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/JRiverCard.png)
 
