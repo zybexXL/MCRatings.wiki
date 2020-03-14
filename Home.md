@@ -95,6 +95,8 @@ Here you can enter API keys for OMDb and TMDb and set other API and MCRatings se
 
 **Max number of Actors, Writers, Directors, etc** - limits the corresponding lists to the chosen value. For instance, it will only get 5 top-billed actors instead of the full list, which might have 50+ entries.
 
+<br>
+
 **TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, or enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others.
 
 <br>
@@ -117,7 +119,6 @@ If a given field name is RED, it means that it doesn't exist in JRiver. You have
 **Enabled checkbox** - Enable or disable fields you want or don't want to use. Disabled fields are removed from the main UI grid.
 
 **Reset mappings** - Resets all mappings back to default 
-
 
 <br>
 
@@ -173,31 +174,17 @@ Poster support and Cast/Crew thumbnail support settings can be adjusted here. Th
 
 Additional options that don't really fit in the other settings tabs :)
 
-*(this section is being updated)*
-
-<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings4.png" width="500px" align="left"/>
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings4.png" width="500px" align="right"/>
 
 **Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding movie info by title/year.
 
-**Add role to Actor names**
+**Add role to Actor names** - Appends the Character name to each Actor's name. So instead of "Keanu Reeves", it becomes "Keanu Reeves [Neo]". This affects only the Actors field.
 
-**Use "webmedia://" for trailer URLs**
+**Use "webmedia://" for trailer URLs** - Select this option to use JRiver's URL format for trailer videos, instead of the standard http:// format. With *webMedia* you can then play the trailer directly on JRiver's Theater View. With regular *http* URLs, you can create a toolbar link to play the trailer on a browser.
 
 **Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a side-effect, the playlist drop-down will not show the number of movies for each playlist.
 
-**Start maximized** - Starts **MCRatings** on full screen window.
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
+**Start maximized** - Starts **MCRatings** on a maximized window (full screen).
 
 <br>
 
