@@ -265,9 +265,11 @@ Cell colors will be updated to highlight any changes (colors can be personalized
 - fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved
 - if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
 
+You can opt to revert any change using the context menu options. Right-click over a cell and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
+
 Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison. On the Poster column, the tooltip will display a thumbnail of the current JRiver poster (if any) and, in the case of a new/better poster being proposed, will also display the new poster's thumbnail side-by-side. You can click the Poster cell or the thumbnail to open the Poster Browser, where you can view all available posters and select a different one - view [The Poster Browser](#The-Poster-Browser) section below for details.
 
-You can opt to revert any change using the context menu options. Right-click over a cell and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterTooltip.png|alt=PosterTooltip]]
 
 <br>
 
