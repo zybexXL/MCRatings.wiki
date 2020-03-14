@@ -299,8 +299,10 @@ The Poster Browser
 The Poster Browser allows you to:
 
 - select posters for your movies in a browser like interface.
-- easy comparison between available posters and the current poster.
-- lock your preferred poster so that you receive no automatic poster proposals.
+- easily sort posters by their resolution or TMDb votes.
+- filter existing posters for a specific language.
+- easy comparison between available on-line posters and the current poster.
+- lock your preferred poster so that you receive no new poster proposals.
 
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
 
