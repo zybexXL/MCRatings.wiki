@@ -297,7 +297,7 @@ The left side of the Poster Browser shows the current Movie Poster. If the optio
 
 The right side initially shows all available posters as thumbnails; you can click on a thumbnail to open a larger version of the poster and compare it with the current poster on the left side. SHIFT+Click on a poster or thumbnail on the right side opens the original full-size poster from TMDb in an external browser. 
 
-You can select your preferred poster by using the *SELECT* links under each thumbnail, or by using the *SELECT* or *SELECT and LOCK* toolbar buttons. The selected poster will be now shown on the Poster Tooltip on the main grid, and will be sent to JRiver when you click *Save to Jriver*. Note that you might need to do *Rebuild Thumbnails" option in JRiver to have it display the correct thumbnail for the updated poster, as JRiver sometimes doesn't automatically refresh the thumbnail.
+You can select your preferred poster by using the *select* links under each thumbnail, or by using the *Select/Select&Lock* toolbar buttons. The selected poster will be now shown on the Poster Tooltip on the main grid, and will be sent to JRiver when you click *Save to Jriver*. Note that you might need to do "*Rebuild Thumbnails*" in JRiver to have it display the correct thumbnail for the updated poster, as JRiver sometimes doesn't automatically refresh the thumbnail.
 
 ### The toolbar
 
