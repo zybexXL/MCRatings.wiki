@@ -27,14 +27,11 @@ This is what **MCRatings** can do for you:
 - Get movie metadata including IMDb Rating, TMDb, Rotten Tomatoes, Metacritic scores ...
 - ... Actors, Director, Writers, Awards, Plot, Tagline, Trailer, Website... and a few more!
 - Poster selection and download, courtesy of the embedded Poster Browser
-- Uses IMDb ID if available (tt number), or movie Title/Year otherwise.
-- Automagically extracts movie title/year from your filenames and folders.
 - Uses the JRiver API to load and update movie tags, so there's no need to mess with Sidecar XMLs.
 - Mapping of which JRiver fields to use and which ones to allow overwrite
+- Color coding of changes for review of new vs previous value before committing it to Jriver
 - Easily revert changes to a movie field, movie row, or entire column of data
-- Lets you easily review new and changed movie metadata before committing it to Jriver.
 - Very functional UI with search/filtering/sort, batch update, click-to-open IMDb page and movie folder, etc.
-- Color coding of changed fields and fields with new information; review of new vs previous value
 - Easter eggs!
 
 <br>
@@ -95,13 +92,9 @@ Here you can enter API keys for OMDb and TMDb and set other API and MCRatings se
 
 **TMDb API Keys** - Please supply one (or more) TMDb key(s) in the *"TMDb API Keys"* field
 
-**Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding movie info by title/year.
-
 **Max number of Actors, Writers, Directors, etc** - limits the corresponding lists to the chosen value. For instance, it will only get 5 top-billed actors instead of the full list, which might have 50+ entries.
 
 **TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, or enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others.
-
-**Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a side-effect, the playlist drop-down will not show the number of movies for each playlist.
 
 <br>
 
@@ -111,7 +104,7 @@ Here you can control which metadata fields you want to use and what are the corr
 
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png" width="500px" ALIGN="right">
 
-The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and Jriver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info and the new **MCRatings** data.
+The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and Jriver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info and the new **MCRatings** data. For some fields which are available on both TMDb and OMDb, you can chose your preferred datasource.
 
 If a given field name is RED, it means that it doesn't exist in JRiver. You have three options to handle this issue:
 - Specify a different field name (one that already exists in JRiver)
@@ -127,11 +120,29 @@ If a given field name is RED, it means that it doesn't exist in JRiver. You have
 
 <br>
 
+**Posters**
+
+Poster support and Cast/Crew thumbnail support settings can be adjusted here. These settings control which posters are automatically selected, the download folder location, image post-processing options, image viewing options, etc.
+
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings3.png" width="500px" align="left"/>
+
+
+<br>
+
+**Misc Settings**
+
+Additional options that don't really fit in the other settings tabs :)
+
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings4.png" width="500px" align="left"/>
+
+
+<br>
+
 **Colors**
 
 Here you can change the appearance of the movie rows and fields. You can change the colors representing selected/unselected movies, changed/unchanged/updated fields, etc.
 
-<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings3.png" width="500px" align="left"/>
+<IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings5.png" width="500px" align="left"/>
 
 Click on each color item to select a new color.
 
