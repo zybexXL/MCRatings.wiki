@@ -18,8 +18,7 @@
 
 <br>
 
-Features
-------
+## Features
 
 **MCRatings** is a companion tool for JRiver Media Center to help tag a movie collection. It retrieves IMDb, TMDb, Metacritic and Rotten Tomatoes movie ratings, along with other movie metadata such as Actors, Director, Studios, Tagline, etc from Open Movie Database (OMDb) and The Movie Database (TMdB). You can decide what changes to keep/skip, and which JRiver fields to update.
 
@@ -37,8 +36,8 @@ This is what **MCRatings** can do for you:
 
 <br>
 
-Requirements  
--------------
+## Requirements  
+
 - .NET Framework 4.6.2 or above (Windows 10 should have it by default)
 - JRiver MediaCenter must be installed on the same PC (client or server)
 - OMDb API key (free or otherwise) - get it from [here](http://www.omdbapi.com/apikey.aspx)
@@ -50,16 +49,16 @@ JRiver does not need to be running when you start **MCRatings**. If it's not run
 
 <br>
 
-Installation and updates  
-----------
+## Installation and updates  
+
 **MCRatings** does not have an installer - just download the latest release and run it directly. You can copy the executable to any folder and create a shortcut to it on your desktop, or just pin it to the Taskbar.
 
 **MCRatings** will automatically check for new versions at startup and notify you if a new release if available. To update to the latest version, open the About window (big "**?**" on the lower right) and press the "Update" button. It's a quick and seamless process and you'll be running the new version in no time.  
 
 <br>
 
-Quick Start
-------
+## Quick Start
+
 1. Backup your JRiver library.
 2. Go back to step 1 and really do it this time.  
 3. Start MCRatings - at first run time, the [Settings UI](#Configuration) will automatically open
@@ -76,8 +75,7 @@ Quick Start
 
 <br>
 
-Configuration
-------------  
+## Configuration 
 
 The Settings panel allows you to control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can enable/disable each field individually and specify if overwrite is allowed on each field. Other configuration settings for **MCRatings** can also be found here.
 
@@ -202,8 +200,7 @@ Click on each color item to select a new color. Some items will change only the 
 
 <br>
 
-How to use MCRatings
-------------
+## How to use MCRatings
 
 When starting **MCRatings** for the first time, the [Configuration](#Configuration) UI will automatically open. After configuring which JRiver fields to use and getting an [OMDb API Key](http://www.omdbapi.com/apikey.aspx) and a [TMDb API Key](http://www.themoviedb.org/settings/api), you're ready to start using **MCRatings**.
 
@@ -213,13 +210,13 @@ Select a playlist from the list and load it. **MCRatings** will fill in the tabl
 
 <br>
 
-**The yellow columns - IMDbID, File Title, FYear, Imported and Lists**
+### The yellow columns
 
 These columns with yellow background are special as they can be manually edited:
-- "File Title" and "FYear" (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb/TMDb.
-- "IMDbID" is editable but is also mapped to a JRiver DB field. You can change it manually to force **MCRatings** to get a specific movie info for the given movie.
-- "Imported" is editable but is also mapped to a JRiver DB field (Imported Date). JRiver does not allow you to change this field, but you can change it here.
-- "Lists" contains the number of Playlists in JRiver that the movie belongs to. While you cannot edit it directly, you can COPY this field from a movie and PASTE on another - this makes the second movie belong to the same playlists as the first one.
+- **File Title** and **FYear** (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb/TMDb.
+- **IMDbID** is editable but is also mapped to a JRiver DB field. You can change it manually to force **MCRatings** to get a specific movie info for the given movie.
+- **Imported** is editable but is also mapped to a JRiver DB field (Imported Date). JRiver does not allow you to change this field, but you can change it here.
+- **Lists** contains the number of Playlists in JRiver that the movie belongs to. While you cannot edit it directly, you can COPY this field from a movie and PASTE on another - this makes the second movie belong to the same playlists as the first one.
 
 When getting movie information from OMDb/TMDb, **MCRatings** will try to find a matching movie:
 - If IMDbID is filled in, it will be used to find a unique match - this is the most accurate option;
@@ -231,7 +228,7 @@ Field values are updated from the Preferred source (TMDb/OMDb) selected in Setti
 
 <br>
 
-**Selecting movies to process**
+### Selecting movies to process
 
 You can select which movies to process before clicking on *"Get Movie Info"*. If you don't select any row, only the currently highlighted row will be processed. There are many ways to select/unselect rows:
 - using the checkbox at the beginning of each row (toggles)
@@ -244,7 +241,7 @@ You can select which movies to process before clicking on *"Get Movie Info"*. If
 
 <br>
 
-**Updating and reviewing movie info**
+### Updating and reviewing movie info
 
 After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb/TMDb and get the info. **MCRatings** caches query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
 
@@ -273,7 +270,7 @@ Hover over a field to see its full text value. On orange cells (changed), the to
 
 <br>
 
-**Saving updated info to JRiver**
+### Saving updated info to JRiver
 
 You can see on the top right the number of changed movies that will be written to JRiver DB. If you click this *"xx changed movies"* label, **MCRatings** will apply a filter to show only the changed movies.
 
@@ -286,8 +283,7 @@ When an updated Poster is saved to JRiver it's possible that JRiver will continu
 <br>
 
 
-The Poster Browser  
-----------
+## The Poster Browser
 
 *(this section is being updated)*
 
@@ -303,8 +299,7 @@ The Poster Browser allows you to:
 
 <br>
 
-UI Elements  
-----------
+## UI Elements
 
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MainUI2.png|alt=MainUI]]
 
@@ -365,8 +360,7 @@ On the context menu, accessible through **right click** over the grid, you'll fi
 
 <br>
 
-Keyboard and mouse shortcuts  
-------
+## Keyboard and mouse shortcuts
 
 **Keyboard shortcuts**  
 
