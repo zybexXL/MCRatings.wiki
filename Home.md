@@ -287,6 +287,8 @@ When an updated Poster is saved to JRiver it's possible that JRiver will continu
 
 Clicking on the Poster column field (or hitting CTRL+B) opens the Poster Browser, which can be used to see all available TMDb posters for a given movie and compare each one to the current JRiver poster, in order to select the best one.
 
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
+
 **Left side: original poster**
 
 The left side of the Poster Browser shows the current Movie Poster. If the option "*Load full-size poster in Poster Browser*" is checked in Settings, this will load and display the full-size poster, otherwise it will display JRiver's thumbnail for the movie. You can click on the poster to toggle between full-size and thumbnail resolutions. SHIFT+Click will open the full-size poster in your default Picture viewer in Windows.
@@ -310,8 +312,6 @@ Buttons on the toolbar allow you to (in order):
 * sort: toggle between thumbnails sorted by Votes or by Resolution
 * Scaling mode: toggle between horizontal/vertical/original scaling modes. The left side has an identical button. 
 * Language filter: show only movies tagged with the selected language
-
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
 
 ### Crew and Cast viewer
 
