@@ -248,6 +248,8 @@ You can select which movies to process before clicking on *"Get Movie Info"*. If
 
 After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb/TMDb and get the info. **MCRatings** caches query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
 
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png|alt=GetMovieInfo]]
+
 **MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings) then the Poster cell will also be updated with the new Poster info. **MCRatings** will only suggest a new poster if its' resolution is greater than the current poster resolution.
 
 If enabled, Cast and Crew thumbnails are also downloaded in background. If any post-processing tasks are configured, they will run in background after *Get Movie Info* is done. This may take some time, depending on the configured script; for slow operations, a spinner will show up in the lower-right corner indicating the number of background tasks still pending.
@@ -302,7 +304,7 @@ The Poster Browser allows you to:
 UI Elements  
 ----------
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png|alt=GetMovieInfo]]
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MainUI2.png|alt=MainUI]]
 
 Here's a list of elements on **MCRatings** main window and their function, from top left to bottom right:
 
