@@ -248,7 +248,11 @@ You can select which movies to process before clicking on *"Get Movie Info"*. If
 
 After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb/TMDb and get the info. **MCRatings** caches query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
 
-**MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. Cell colors will be updated to highlight any changes (colors can be personalized in Settings):
+**MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings) then the Poster cell will also be updated with the new Poster info. **MCRatings** will only suggest a new poster if its' resolution is greater than the current poster resolution.
+
+If enabled, Cast and Crew thumbnails are also downloaded in background. If any post-processing tasks are configured, they will run in background after *Get Movie Info* is done. This may take some time, depending on the configured script; for slow operations, a spinner will show up in the lower-right corner indicating the number of background tasks still pending.
+
+Cell colors will be updated to highlight any changes (colors can be personalized in Settings):
 
 - green background indicates that the field was previously blank and now has a value (new)
 - orange background indicates that the previously existing value was overwritten with a new value (change)
@@ -259,9 +263,7 @@ After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to con
 - fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved
 - if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
 
-If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings), then the Poster cell will also be updated with the new Poster info in orange/green. **MCRatings** will only suggest a new poster if its' resolution is greater than the current poster resolution. You can click the Poster cell to open the Poster Browser where you can view all available posters and select a different one - view [The Poster Browser](#The-Poster-Browser) section below for details.
-
-Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison. On the Poster column, the tooltip will display a thumbnail of the current JRiver poster (if any) and, in the case of a new/better poster being proposed, will also display the new poster's thumbnail side-by-side.
+Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison. On the Poster column, the tooltip will display a thumbnail of the current JRiver poster (if any) and, in the case of a new/better poster being proposed, will also display the new poster's thumbnail side-by-side. You can click the Poster cell or the thumbnail to open the Poster Browser, where you can view all available posters and select a different one - view [The Poster Browser](#The-Poster-Browser) section below for details.
 
 You can opt to revert any change using the context menu options. Right-click over a cell and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
 
