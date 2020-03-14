@@ -218,12 +218,6 @@ Click on each color item to select a new color. Some items will change only the 
 
 <br>
 
-<br>
-
-<br>
-
-<br>
-
 How to use MCRatings
 ------------
 
