@@ -29,7 +29,7 @@ This is what **MCRatings** can do for you:
 - Poster selection and download, courtesy of the embedded Poster Browser
 - Uses the JRiver API to load and update movie tags, so there's no need to mess with Sidecar XMLs.
 - Mapping of which JRiver fields to use and which ones to allow overwrite
-- Color coding of changes for review of new vs previous value before committing it to Jriver
+- Color coding of changes for review of new vs previous value before committing it to JRiver
 - Easily revert changes to a movie field, movie row, or entire column of data
 - Very functional UI with search/filtering/sort, batch update, click-to-open IMDb page and movie folder, etc.
 - Easter eggs!
@@ -43,7 +43,7 @@ This is what **MCRatings** can do for you:
 - OMDb API key (free or otherwise) - get it from [here](http://www.omdbapi.com/apikey.aspx)
 - TMDb API key (free) - get it from [here](http://www.themoviedb.org/settings/api) (you may need to register a TMDb account first)
 
-**MCRatings** was developed and tested alongside Jriver MC 24, 25 and 26 on Windows 10.
+**MCRatings** was developed and tested alongside JRiver MC 24, 25 and 26 on Windows 10.
 
 JRiver does not need to be running when you start **MCRatings**. If it's not running **MCRatings** will start it (as a hidden process). For practical purposes we recommend you run both applications simultaneously.
 
@@ -105,7 +105,7 @@ Here you can control which metadata fields you want to use and what are the corr
 
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png" width="500px" ALIGN="right">
 
-The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and Jriver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info and the new **MCRatings** data. For some fields which are available on both TMDb and OMDb, you can chose your preferred datasource.
+The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and JRiver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info and the new **MCRatings** data. For some fields which are available on both TMDb and OMDb, you can chose your preferred datasource.
 
 If a given field name is RED, it means that it doesn't exist in JRiver. You have three options to handle this issue:
 - Specify a different field name (one that already exists in JRiver)
@@ -285,17 +285,39 @@ When an updated Poster is saved to JRiver it's possible that JRiver will continu
 
 ## The Poster Browser
 
-*(this section is being updated)*
+Clicking on the Poster column field (or hitting CTRL+B) opens the Poster Browser, which can be used to see all available TMDb posters for a given movie and compare each one to the current JRiver poster, in order to select the best one.
 
-The Poster Browser allows you to:
+**Left side: original poster**
 
-- select posters for your movies in a browser like interface.
-- easily sort posters by their resolution or TMDb votes.
-- filter existing posters for a specific language.
-- easy comparison between available on-line posters and the current poster.
-- lock your preferred poster so that you receive no new poster proposals.
+The left side of the Poster Browser shows the current Movie Poster. If the option "*Load full-size poster in Poster Browser*" is checked in Settings, this will load and display the full-size poster, otherwise it will display JRiver's thumbnail for the movie. You can click on the poster to toggle between full-size and thumbnail resolutions. SHIFT+Click will open the full-size poster in your default Picture viewer in Windows.
+
+**Right side: available posters**
+
+The right side initially shows all available posters as thumbnails; you can click on a thumbnail to open a larger version of the poster and compare it with the current poster on the left side. SHIFT+Click on a poster or thumbnail on the right side opens the original full-size poster from TMDb in an external browser. 
+
+You can select your preferred poster by using the *SELECT* links under each thumbnail, or by using the *SELECT* or *SELECT and LOCK* toolbar buttons. The selected poster will be now shown on the Poster Tooltip on the main grid, and will be sent to JRiver when you click *Save to Jriver*. Note that you might need to do *Rebuild Thumbnails" option in JRiver to have it display the correct thumbnail for the updated poster, as JRiver sometimes doesn't automatically refresh the thumbnail.
+
+### The toolbar
+
+Buttons on the toolbar allow you to (in order):
+
+* home: go back to the thumbnail view (keyboard: up arrow or mouse Back button)
+* back: open previous poster (keyboard: left arrow or mouse wheel)
+* next: open next poster (keyboard: right arrow or mouse wheel)
+* accept: set the current poster as the new poster for the movie
+* accept and lock: set the new poster, and lock the cell to prevent future changes
+* thumbnail size: toggle between small and large thumbnail view
+* sort: toggle between thumbnails sorted by Votes or by Resolution
+* Scaling mode: toggle between horizontal/vertical/original scaling modes. The left side has an identical button. 
+* Language filter: show only movies tagged with the selected language
 
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
+
+### Crew and Cast viewer
+
+As a bonus, you can click on the **Oscar** button (top-right corner) to toggle the Crew/Cast viewer. This view displays the main cast members and their roles in the movie, as well as the top Crew and their jobs (Director, Producer, Writer, etc). You can SHIFT+Click on any thumbnail to open the full-size version on an external browser.
+
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/CastBrowser.png|alt=CastBrowser]]
 
 <br>
 
