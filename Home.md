@@ -83,7 +83,7 @@ The Settings panel allows you to control which metadata fields you want to use a
 
 <br>
 
-**API Settings** 
+### API Settings
 
 Here you can enter API keys for OMDb and TMDb and set other API and MCRatings settings:
 
@@ -101,7 +101,7 @@ Here you can enter API keys for OMDb and TMDb and set other API and MCRatings se
 
 <br>
 
-**Field mapping**   
+### Field mapping   
 
 Here you can control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can also select the data-source for each field, enable/disable it, and specify if overwrite is allowed.
 
@@ -122,61 +122,45 @@ If a given field name is RED, it means that it doesn't exist in JRiver. You have
 
 <br>
 
-**Posters**
+### Posters
 
 Poster support and Cast/Crew thumbnail support settings can be adjusted here. These settings control which posters are automatically selected, the download folder location, image post-processing options, image viewing options, etc.
 
-*(this section is being updated)*
-
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings3.png" width="500px" align="left"/>
 
-<br>
+**Poster Support Enabled** - Select to enable Poster functions. When disabled, the "Poster" column on the main datagrid will also disappear, and Poster Browser will not be available.
+
+**Save posters to this folder** - If checked, posters will be saved to the chosen folder. This path will be used when setting the Poster filepath in JRiver, so you can have all posters saved to the same location. This can be useful to prevent your movie disks/NAS from spinning up to load the poster while you are browsing movies in JRiver. If this option is unchecked, posters will be saved to the respective movie folder.
+
+**Also save posters to the movie folders** - Save an additional copy of the poster to the respective movie folder. The poster filepath saved to JRiver will still be the location set above, this is just an extra copy.
+
+**Select poster based on TMDb preferred language** - When doing *Get Movie Info*, this option selects the best poster among posters in the language you defined as Preferred Language (*API Settings* tab). If unchecked, all posters are considered for automatic selection.
+
+**Select poster with highest vote average** - When doing *Get Movie Info*, this option selects the poster with highest voting average. If unchecked, the poster with highest resolution is selected instead (default). Note that TMDb posters don't receive many votes, so the average scores are often meaningless.
+
+**Load full-size Poster in Poster Browser** - Check this option to display the full-res poster by default on the left side of the Poster Browser (current poster). If unchecked, only the thumbnail will be displayed. You can still click on the thumbnail to trigger the full-res poster load. When the posters are stored in the movie folders, you may want to uncheck this option so that your disk/NAS doesn't spin-up to load the poster.
+
+**Show small thumbnails ** - Display small thumbnails on the Poster tooltip (hover th emouse over the Poster cell to see the tooltip). Uncheck this option to display large thumbnails instead.
+
+**Run post-processing command on downloaded posters** - Enter a command to execute for **each** downloaded poster. This can be used to perform changes to the downloaded images, such as adding a frame or jewel-case, converting formats, copy to other locations, etc. The command can be any valid Windows executable command line, with full path. You can add many special parameters to the command - right-click on the textbox brings up a menu with all available parameter variables.
+
+**Save actor/crew thumbnails to this folder** - Set this option and enter a folder location to enable downloading actor/crew profile thumbnails for each movie when you do *Get Movie Info*. These thumbnails can be used on JRiver's Theater View and Movie Tooltips (see JRiver's Interact forum for details)
+
+**Save as PNG** - Convert downloaded thumbnails to PNG (default is JPG). JRiver currently only displays PNG images in the Movie tooltip.
+
+**Thumbnail size** - Select Small/Medium/Large thumbnail image size
+
+**Run post-processing command on downloaded thumbnails** - Enter a command to execute for **each** downloaded thumbnail. This can be used to perform changes to the downloaded images, such as adding a frame, overlaying the person's name/job/role, copying to other locations, etc. The command can be any valid Windows executable command line, with full path. You can add many special parameters to the command - right-click on the textbox brings up a menu with all available parameter variables.
 
 <br>
 
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-**Misc Settings**
+### Misc Settings
 
 Additional options that don't really fit in the other settings tabs :)
 
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings4.png" width="500px" align="right"/>
 
-**Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding movie info by title/year.
+**Filename cleanup** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding movie info by title/year.
 
 **Add role to Actor names** - Appends the Character name to each Actor's name. So instead of "Keanu Reeves", it becomes "Keanu Reeves [Neo]". This affects only the Actors field.
 
@@ -188,7 +172,7 @@ Additional options that don't really fit in the other settings tabs :)
 
 <br>
 
-**Colors**
+### Colors
 
 Here you can change the appearance of the movie rows and fields. You can change the colors representing selected/unselected movies, changed/unchanged/updated fields, etc.
 
