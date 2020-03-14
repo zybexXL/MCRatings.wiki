@@ -136,7 +136,7 @@ Poster support and Cast/Crew thumbnail support settings can be adjusted here. Th
 
 **Select poster based on TMDb preferred language** - When doing *Get Movie Info*, this option selects the best poster among posters in the language you defined as Preferred Language (*API Settings* tab). If unchecked, all posters are considered for automatic selection.
 
-**Select poster with highest vote average** - When doing *Get Movie Info*, this option selects the poster with highest voting average. If unchecked, the poster with highest resolution is selected instead (default). Note that TMDb posters don't receive many votes, so the average scores are often meaningless.
+**Select poster with highest vote average** - When doing *Get Movie Info*, this option selects the poster with highest voting average. If unchecked, the poster with highest resolution is selected instead (default). Note that TMDb posters don't receive many votes, so the average scores are often meaningless. 
 
 **Load full-size Poster in Poster Browser** - Check this option to display the full-res poster by default on the left side of the Poster Browser (current poster). If unchecked, only the thumbnail will be displayed. You can still click on the thumbnail to trigger the full-res poster load. When the posters are stored in the movie folders, you may want to uncheck this option so that your disk/NAS doesn't spin-up to load the poster.
 
@@ -215,10 +215,10 @@ Select a playlist from the list and load it. **MCRatings** will fill in the tabl
 
 **The yellow columns - IMDbID, File Title, FYear, Imported and Lists**
 
-These three columns with yellow background are special as they can be manually edited:
+These columns with yellow background are special as they can be manually edited:
 - "File Title" and "FYear" (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb/TMDb.
-- "IMDbID" is editable but is also mapped to a JRiver DB field.
-- "Imported" is editable but is also mapped to a JRiver DB field (Imported Date).
+- "IMDbID" is editable but is also mapped to a JRiver DB field. You can change it manually to force **MCRatings** to get a specific movie info for the given movie.
+- "Imported" is editable but is also mapped to a JRiver DB field (Imported Date). JRiver does not allow you to change this field, but you can change it here.
 - "Lists" contains the number of Playlists in JRiver that the movie belongs to. While you cannot edit it directly, you can COPY this field from a movie and PASTE on another - this makes the second movie belong to the same playlists as the first one.
 
 When getting movie information from OMDb/TMDb, **MCRatings** will try to find a matching movie:
@@ -255,10 +255,13 @@ After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to con
 - green text indicates that the current value is the same as returned from OMDb/TMDb (confirmed)
 - blue text indicates that both OMDB and TMDb returned a blank value, but the field already contains some text (unconfirmed)
 - fields which are disabled in settings will not get any update
+- individual cells can be locked using the context menu; a locked cell is displayed in red, and will never be overwritten with a new value. Use can use cell locking to preserve a given value that you know is right, or to keep your current Poster for a movie without having MCRatings suggest a new one each time you refresh.
 - fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved
 - if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
 
-Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison.
+If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings), then the Poster cell will also be updated with the new Poster info in orange/green. **MCRatings** will only suggest a new poster if its' resolution is greater than the current poster resolution. You can click the Poster cell to open the Poster Browser where you can view all available posters and select a different one - view [The Poster Browser](#The-Poster-Browser) section below for details.
+
+Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison. On the Poster column, the tooltip will display a thumbnail of the current JRiver poster (if any) and, in the case of a new/better poster being proposed, will also display the new poster's thumbnail side-by-side.
 
 You can opt to revert any change using the context menu options. Right-click over a cell and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
 
@@ -270,7 +273,9 @@ You can see on the top right the number of changed movies that will be written t
 
 Press *"Save to JRiver"* once you are satisfied with the changes. Note that this button **does not** require selection of rows; all changed rows will be sent to JRiver.
 
-PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **MCRatings**. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.  
+PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **MCRatings**. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.
+
+When an updated Poster is saved to JRiver it's possible that JRiver will continue to display the previous poster as the movie thumbnail. This is because JRiver doesn't always automatically rebuild its thumbnail cache, so it still displays the previous one. To force it to display the correct poster, please right click on the Movie in JRiver and select *Cover Art -> Rebuild Thumbnail*.
 
 <br>
 
@@ -326,7 +331,7 @@ On the context menu, accessible through **right click** over the grid, you'll fi
 
 
 
-* Select rows using different criteria
+* Select rows using different criteria:
   * movies with/without a valid IMDb ID  
   * movies which are currently missing ALL ratings
   * movies with mismatched File Title/Year and JRiver Title/Year
@@ -336,16 +341,23 @@ On the context menu, accessible through **right click** over the grid, you'll fi
   * with locked fields
   * without Poster
   * with Poster in common folder
-* Revert changes to field / specific row(s) / column
-* Revert ALL changes (discard)
-* copy/paste a field value (only on yellow columns)
-* Save an URL shortcut on the movie folder pointing to the IMDB page
-* Poster operations
+* Revert changes to field / column / current row / selected row(s)
+* Revert ALL changes (discard - similar to reloading the playlist)
+* copy/paste a field value (you can only paste values on yellow columns)
+* Save an URL shortcut on the movie folder pointing to its' IMDb page
+* Poster operations:
   * Transfer to Poster Folder
   * Transfer to Movie Folder
   * Sync Movie and Poster Folders
   * Rebuild JRiver thumbnails
   * Remove Poster
+* Open:
+  * Poster Browser UI
+  * Movie Folder, in Windows Explorer
+  * IMDb page, in browser
+  * TMDb page, in browser
+  * Movie trailer, in browser - youtube, usually
+  * Statistics info for **MCRatings** usage
 
 <br>
 
@@ -356,13 +368,13 @@ Keyboard and mouse shortcuts
 
 Key | Action
 --- | --- 
-ALT-G | get Movie Info
-ALT-S | save to JRiver
+ALT-L | (or F5) [re]load Playlist
+ALT-G | (or F8) get Movie Info
+ALT-S | (or F10) save to JRiver
 ALT-O | toggle "allow overwrite"
 ALT-T | toggle "use JR Title/Year"
 ALT-F | toggle "Filter"
 ALT-V | toggle "View only selected"
-ALT-L | [re]load Playlist
 ALT-F4 | interlude
 SPACE | selects/un-selects highlighted row.  
 CTRL-A | select all rows
@@ -371,7 +383,9 @@ CTRL-C | copy current cell contents (last clicked cell)
 CTRL-V | paste into current cell (only for yellow/editable cells)
 CTRL-F | jumps to the search box
 CTRL-I | open Statistics 
-F3 | find next match.  
+F1 | open About dialog
+F3 | find next match.
+F12 | open Statistics
 
 <br>
 
@@ -389,5 +403,4 @@ CTRL + click on IMDbID field | opens IMDb page with that ID
 CTRL + click on filename | opens folder where filename is located
 Click any row; SHIFT+click other row | select range of rows
 
-<br>
 <br>
