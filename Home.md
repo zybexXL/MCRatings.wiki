@@ -296,6 +296,12 @@ The Poster Browser
 
 *(this section is being updated)*
 
+The Poster Browser allows you to:
+
+- select posters for your movies in a browser like interface.
+- easy comparison between available posters and the current poster.
+- lock your preferred poster so that you receive no automatic poster proposals.
+
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
 
 
