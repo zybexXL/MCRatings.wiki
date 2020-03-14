@@ -295,6 +295,7 @@ The Poster Browser allows you to:
 
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
 
+<br>
 
 UI Elements  
 ----------
@@ -328,9 +329,6 @@ About | program information, and "check for update" button. You can update to a 
 
 On the context menu, accessible through **right click** over the grid, you'll find options to:
 
-
-
-
 * Select rows using different criteria:
   * movies with/without a valid IMDb ID  
   * movies which are currently missing ALL ratings
@@ -346,11 +344,11 @@ On the context menu, accessible through **right click** over the grid, you'll fi
 * copy/paste a field value (you can only paste values on yellow columns)
 * Save an URL shortcut on the movie folder pointing to its' IMDb page
 * Poster operations:
-  * Transfer to Poster Folder
-  * Transfer to Movie Folder
-  * Sync Movie and Poster Folders
-  * Rebuild JRiver thumbnails
-  * Remove Poster
+  * Transfer to Poster Folder - copies the movie Poster from the Common Poster folder (defined in Settings) to the Movie folder (where the actual movie file is). JRiver is updated **immediately** with the new Poster path.
+  * Transfer to Movie Folder - copies the movie Poster from the Movie folder (where the actual movie file is) to the Common Poster folder (defined in Settings). JRiver is updated **immediately** with the new Poster path.
+  * Sync Movie and Poster Folders - copies the Poster from the Movie folder to the Common Poster folder (or vice-versa, depending on where the current "oficial" JRiver poster location is) so that both locations are in sync. JRiver poster path is NOT changed.
+  * Rebuild JRiver thumbnails - this is sometimes needed to force JRiver to display the correct Poster thumbnail after a poster change.
+  * Remove Poster - removes current poster. This change is only written to JRiver after *Save Changes*.
 * Open:
   * Poster Browser UI
   * Movie Folder, in Windows Explorer
