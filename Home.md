@@ -278,7 +278,7 @@ Press *"Save to JRiver"* once you are satisfied with the changes. Note that this
 
 PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **MCRatings**. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.
 
-When an updated Poster is saved to JRiver it's possible that JRiver will continue to display the previous poster as the movie thumbnail. This is because JRiver doesn't always automatically rebuild its thumbnail cache, so it still displays the previous one. To force it to display the correct poster, please right click on the Movie in JRiver and select *Cover Art -> Rebuild Thumbnail*.
+When an updated Poster is saved to JRiver it's possible that JRiver will continue to display the previous poster as the movie thumbnail (and as a consequence, **MCRatings** will also still display the old poster in its' own Poster Tooltip). This is because JRiver doesn't always automatically rebuild its thumbnail cache, so it still displays the previous one. To force it to display the correct poster, please right click on the Movie in JRiver and select *Cover Art -> Rebuild Thumbnail*.
 
 <br>
 
@@ -297,7 +297,7 @@ The left side of the Poster Browser shows the current Movie Poster. If the optio
 
 The right side initially shows all available posters as thumbnails; you can click on a thumbnail to open a larger version of the poster and compare it with the current poster on the left side. SHIFT+Click on a poster or thumbnail on the right side opens the original full-size poster from TMDb in an external browser. 
 
-You can select your preferred poster by using the *select* links under each thumbnail, or by using the *Select/Select&Lock* toolbar buttons. The selected poster will be now shown on the Poster Tooltip on the main grid, and will be sent to JRiver when you click *Save to Jriver*. Note that you might need to do "*Rebuild Thumbnails*" in JRiver to have it display the correct thumbnail for the updated poster, as JRiver sometimes doesn't automatically refresh the thumbnail.
+You can select your preferred poster by using the *select* links under each thumbnail, or by using the *Select/Select&Lock* toolbar buttons. The selected poster will be now shown on the Poster Tooltip on the main grid, and will be sent to JRiver when you click *Save to Jriver*. Note that you might need to do "*Rebuild Thumbnails*" in JRiver to have it display the correct thumbnail for the updated poster, as JRiver sometimes doesn't automatically refresh the thumbnail. If this happens, **MCRatings** will also display the wrong/previous poster in its own Poster Tooltip, as that is the information provided by JRiver.
 
 ### The toolbar
 
