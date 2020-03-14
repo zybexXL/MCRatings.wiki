@@ -9,6 +9,7 @@
 [Quick Start](#Quick-Start)<br>
 [Configuration](#Configuration)<br>
 [How to use MCRatings](#How-to-use-MCRatings)<br>
+[The Poster Browser](#The-Poster-Browser)<br>
 [UI elements](#UI-elements)<br>
 [Keyboard and mouse shortcuts](#keyboard-and-mouse-shortcuts)<br>
 <br>
@@ -124,8 +125,41 @@ If a given field name is RED, it means that it doesn't exist in JRiver. You have
 
 Poster support and Cast/Crew thumbnail support settings can be adjusted here. These settings control which posters are automatically selected, the download folder location, image post-processing options, image viewing options, etc.
 
+*(this section is being updated)*
+
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings3.png" width="500px" align="left"/>
 
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
 
 <br>
 
@@ -133,8 +167,39 @@ Poster support and Cast/Crew thumbnail support settings can be adjusted here. Th
 
 Additional options that don't really fit in the other settings tabs :)
 
+*(this section is being updated)*
+
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings4.png" width="500px" align="left"/>
 
+**Cleanup filenames** - Sometimes the filenames of your movies have extra/invalid information not related to the movie title itself. Insert the keywords you want automagically removed from your movie titles here. This helps matching and finding movie info by title/year.
+
+**Add role to Actor names**
+
+**Use "webmedia://" for trailer URLs**
+
+**Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a side-effect, the playlist drop-down will not show the number of movies for each playlist.
+
+**Start maximized** - Starts **MCRatings** on full screen window.
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
 
 <br>
 
@@ -144,7 +209,7 @@ Here you can change the appearance of the movie rows and fields. You can change 
 
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings5.png" width="500px" align="left"/>
 
-Click on each color item to select a new color.
+Click on each color item to select a new color. Some items will change only the foreground color (text color), other will change the background color. This is by design and is needed to keep the interface consistent.
 
 **Reset colors** - Resets all colors back to default 
 
@@ -249,6 +314,14 @@ Press *"Save to JRiver"* once you are satisfied with the changes. Note that this
 PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **MCRatings**. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.  
 
 <br>
+
+
+The Poster Browser  
+----------
+
+*(this section is being updated)*
+
+[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
 
 
 UI Elements  
