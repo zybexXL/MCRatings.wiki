@@ -140,7 +140,7 @@ Poster support and Cast/Crew thumbnail support settings can be adjusted here. Th
 
 **Load full-size Poster in Poster Browser** - Check this option to display the full-res poster by default on the left side of the Poster Browser (current poster). If unchecked, only the thumbnail will be displayed. You can still click on the thumbnail to trigger the full-res poster load. When the posters are stored in the movie folders, you may want to uncheck this option so that your disk/NAS doesn't spin-up to load the poster.
 
-**Show small thumbnails** - Display small thumbnails on the Poster tooltip (hover th emouse over the Poster cell to see the tooltip). Uncheck this option to display large thumbnails instead.
+**Show small thumbnails** - Display small thumbnails on the Poster tooltip (hover the mouse over the Poster cell to see the tooltip). Uncheck this option to display large thumbnails instead.
 
 **Run post-processing command on downloaded posters** - Enter a command to execute for **each** downloaded poster. This can be used to perform changes to the downloaded images, such as adding a frame or jewel-case, converting formats, copy to other locations, etc. The command can be any valid Windows executable command line, with full path. You can add many special parameters to the command - right-click on the textbox brings up a menu with all available parameter variables.
 
@@ -329,7 +329,7 @@ About | program information, and "check for update" button. You can update to a 
 
 <br>
 
-**Context menu**
+### Context menu
 
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/ContextMenu.png" width="500px" ALIGN="right" />
 
