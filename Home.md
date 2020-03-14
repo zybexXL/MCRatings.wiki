@@ -163,6 +163,12 @@ Poster support and Cast/Crew thumbnail support settings can be adjusted here. Th
 
 <br>
 
+<br>
+
+<br>
+
+<br>
+
 **Misc Settings**
 
 Additional options that don't really fit in the other settings tabs :)
@@ -195,14 +201,6 @@ Additional options that don't really fit in the other settings tabs :)
 
 <br>
 
-<br>
-
-<br>
-
-<br>
-
-<br>
-
 **Colors**
 
 Here you can change the appearance of the movie rows and fields. You can change the colors representing selected/unselected movies, changed/unchanged/updated fields, etc.
@@ -212,10 +210,6 @@ Here you can change the appearance of the movie rows and fields. You can change 
 Click on each color item to select a new color. Some items will change only the foreground color (text color), other will change the background color. This is by design and is needed to keep the interface consistent.
 
 **Reset colors** - Resets all colors back to default 
-
-<br>
-
-<br>
 
 <br>
 
