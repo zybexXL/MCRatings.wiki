@@ -136,13 +136,13 @@ Poster support and Cast/Crew thumbnail support settings can be adjusted here. Th
 
 **Select poster with highest vote average** - When doing *Get Movie Info*, this option selects the poster with highest voting average. If unchecked, the poster with highest resolution is selected instead (default). Note that TMDb posters don't receive many votes, so the average scores are often meaningless. 
 
-**Load full-size Poster in Poster Browser** - Check this option to display the full-res poster by default on the left side of the Poster Browser (current poster). If unchecked, only the thumbnail will be displayed. You can still click on the thumbnail to trigger the full-res poster load. When the posters are stored in the movie folders, you may want to uncheck this option so that your disk/NAS doesn't spin-up to load the poster.
+**Load full-size Poster in Poster Browser** - Check this option to display the full-res poster by default on the left side of the Poster Browser (current poster). If unchecked, only the thumbnail will be displayed. You can still click on the thumbnail to trigger the full-res poster load. When the posters are linked to their movie folders, you may want to uncheck this option so that your disk/NAS doesn't spin-up to load the poster.
 
 **Show small thumbnails** - Display small thumbnails on the Poster tooltip (hover the mouse over the Poster cell to see the tooltip). Uncheck this option to display large thumbnails instead.
 
 **Run post-processing command on downloaded posters** - Enter a command to execute for **each** downloaded poster. This can be used to perform changes to the downloaded images, such as adding a frame or jewel-case, converting formats, copy to other locations, etc. The command can be any valid Windows executable command line, with full path. You can add many special parameters to the command - right-click on the textbox brings up a menu with all available parameter variables.
 
-**Save actor/crew thumbnails to this folder** - Set this option and enter a folder location to enable downloading actor/crew profile thumbnails for each movie when you do *Get Movie Info*. These thumbnails can be used on JRiver's Theater View and Movie Tooltips (see JRiver's Interact forum for details)
+**Save actor/crew thumbnails to this folder** - Set this option and enter a folder location to enable downloading actor/crew profile thumbnails for each movie when you do *Get Movie Info*. These thumbnails can be used on JRiver's Theater View and Movie Tooltips (see JRiver's [Interact forum](https://yabb.jriver.com/interact/index.php/topic,119385) for details)
 
 **Save as PNG** - Convert downloaded thumbnails to PNG (default is JPG). JRiver currently only displays PNG images in the Movie tooltip.
 
@@ -369,7 +369,7 @@ On the context menu, accessible through **right click** over the grid, you'll fi
 * Poster operations:
   * Transfer to Poster Folder - copies the movie Poster from the Common Poster folder (defined in Settings) to the Movie folder (where the actual movie file is). JRiver is updated **immediately** with the new Poster path.
   * Transfer to Movie Folder - copies the movie Poster from the Movie folder (where the actual movie file is) to the Common Poster folder (defined in Settings). JRiver is updated **immediately** with the new Poster path.
-  * Sync Movie and Poster Folders - copies the Poster from the Movie folder to the Common Poster folder (or vice-versa, depending on where the current "oficial" JRiver poster location is) so that both locations are in sync. JRiver poster path is NOT changed.
+  * Sync Movie and Poster Folders - copies the Poster from the Movie folder to the Common Poster folder (or vice-versa, depending on where the current "official" JRiver poster location is) so that both locations are in sync. JRiver poster path is NOT changed.
   * Rebuild JRiver thumbnails - this is sometimes needed to force JRiver to display the correct Poster thumbnail after a poster change.
   * Remove Poster - removes current poster. This change is only written to JRiver after *Save Changes*.
 * Open:
