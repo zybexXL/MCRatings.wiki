@@ -260,8 +260,8 @@ Cell colors will be updated to highlight any changes (colors can be personalized
 - blue text indicates that both OMDB and TMDb returned a blank value, but the field already contains some text (unconfirmed)
 - fields which are disabled in settings will not get any update
 - individual cells can be locked using the context menu; a locked cell is displayed in red, and will never be overwritten with a new value. Use can use cell locking to preserve a given value that you know is right, or to keep your current Poster for a movie without having MCRatings suggest a new one each time you refresh.
-- fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved
-- if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
+
+Fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved. if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
 
 You can opt to revert any change using the context menu options. Right-click over a cell and select the desired menu option to undo changes to a single cell, a movie row, or an entire column.
 
