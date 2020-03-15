@@ -27,6 +27,7 @@ This is what **MCRatings** can do for you:
 - Get movie metadata including IMDb Rating, TMDb, Rotten Tomatoes, Metacritic scores ...
 - ... Actors, Director, Writers, Awards, Plot, Tagline, Trailer, Website... and a few more!
 - Poster selection and download, courtesy of the embedded Poster Browser
+- Actor and Crew thumbnail downloads for each movie
 - Uses the JRiver API to load and update movie tags, so there's no need to mess with Sidecar XMLs.
 - Mapping of which JRiver fields to use and which ones to allow overwrite
 - Color coding of changes for review of new vs previous value before committing it to JRiver
