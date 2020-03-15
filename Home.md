@@ -286,7 +286,7 @@ When an updated Poster is saved to JRiver it's possible that JRiver will continu
 
 ## The Poster Browser
 
-Clicking on the Poster column field (or hitting CTRL+B) opens the Poster Browser, which can be used to see all available TMDb posters for a given movie and compare each one to the current JRiver poster, in order to select the best one.
+Clicking on the Poster column field (or hitting CTRL+B) opens the Poster Browser, which can be used to see all available TMDb posters for a given movie and compare each one to the current JRiver poster, in order to select the best one. Note that Posters will only show up after doing *Get Movie Info* for the selected movie.
 
 [![Poster Browser](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/PosterBrowser2.png)
 
