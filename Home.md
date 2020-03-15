@@ -53,7 +53,7 @@ JRiver does not need to be running when you start **MCRatings**. If it's not run
 
 **MCRatings** does not have an installer - just download the latest release and run it directly. You can copy the executable to any folder and create a shortcut to it on your desktop, or just pin it to the Taskbar.
 
-**MCRatings** will automatically check for new versions at startup and notify you if a new release if available. To update to the latest version, open the About window (big "**?**" on the lower right) and press the "Update" button. It's a quick and seamless process and you'll be running the new version in no time.  
+**MCRatings** will automatically check for new versions at startup and notify you if a new release is available. To update to the latest version, open the About window (big "**?**" on the lower right) and press the "Update" button. It's a quick and seamless process and you'll be running the new version in no time.  
 
 <br>
 
@@ -83,7 +83,7 @@ The Settings panel allows you to control which metadata fields you want to use a
 
 ### API Settings
 
-Here you can enter API keys for OMDb and TMDb and set other API and MCRatings settings:
+Here you can enter API keys for OMDb/TMDb and define other API settings:
 
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings1.png" width="500px" ALIGN="left">
 
@@ -95,7 +95,7 @@ Here you can enter API keys for OMDb and TMDb and set other API and MCRatings se
 
 <br>
 
-**TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, or enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others.
+**TMDb preferred language** - Language to fetch data from TMDb (OMDb is english-only). You can select one of the choices from the drop-down box, or enter your own country code (a valid ISO-639 2-letter code). This choice affects TMDb data for a number of fields, which will return data in the selected language if available. These include movie Title, Description, Tagline, Genres, Trailer, Website, Runtime, and possibly others. It also defines the preferred language when automatically selecting a Poster from all TMDb posters available.
 
 <br>
 
