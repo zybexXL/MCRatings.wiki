@@ -246,7 +246,7 @@ You can select which movies to process before clicking on *"Get Movie Info"*. If
 
 After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb/TMDb and get the info. **MCRatings** caches query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png|alt=GetMovieInfo]]
+[![GetMovieInfo](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/GetMovieInfo.png)
 
 **MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings) then the Poster cell will also be updated with the new Poster info. **MCRatings** will only suggest a new poster if its resolution is greater than the current poster resolution.
 
@@ -267,7 +267,7 @@ You can opt to revert any change using the context menu options. Right-click ove
 
 Hover over a field to see its full text value. On orange cells (changed), the tooltip will show both the new and the previous value for comparison. On the Poster column, the tooltip will display a thumbnail of the current JRiver poster (if any) and, in the case of a new/better poster being proposed, will also display the new poster's thumbnail side-by-side. You can click the Poster cell or the thumbnail to open the Poster Browser, where you can view all available posters and select a different one - view [The Poster Browser](#The-Poster-Browser) section below for details.
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterTooltip.png|alt=PosterTooltip]]
+[![PosterTooltip](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterTooltip.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/PosterTooltip.png)
 
 <br>
 
@@ -288,7 +288,7 @@ When an updated Poster is saved to JRiver it's possible that JRiver will continu
 
 Clicking on the Poster column field (or hitting CTRL+B) opens the Poster Browser, which can be used to see all available TMDb posters for a given movie and compare each one to the current JRiver poster, in order to select the best one.
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png|alt=PosterBrowser]]
+[![Poster Browser](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/PosterBrowser2.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/PosterBrowser2.png)
 
 **Left side: original poster**
 
@@ -318,13 +318,13 @@ Buttons on the toolbar allow you to (in order):
 
 As a bonus, you can click on the **Oscar** button (top-right corner) to toggle the Crew/Cast viewer. This view displays the main cast members and their roles in the movie, as well as the top Crew and their jobs (Director, Producer, Writer, etc). You can SHIFT+Click on any thumbnail to open the full-size version on an external browser.
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/CastBrowser.png|alt=CastBrowser]]
+[![Cast Browser](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/CastBrowser.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/CastBrowser.png)
 
 <br>
 
 ## UI Elements
 
-[[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MainUI2.png|alt=MainUI]]
+[![MainUI](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MainUI2.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/MainUI2.png)
 
 Here's a list of elements on **MCRatings** main window and their function, from top left to bottom right:
 
