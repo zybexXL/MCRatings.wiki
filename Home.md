@@ -248,7 +248,7 @@ After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to con
 
 [[https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png|alt=GetMovieInfo]]
 
-**MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings) then the Poster cell will also be updated with the new Poster info. **MCRatings** will only suggest a new poster if its' resolution is greater than the current poster resolution.
+**MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings) then the Poster cell will also be updated with the new Poster info. **MCRatings** will only suggest a new poster if its resolution is greater than the current poster resolution.
 
 If enabled, Cast and Crew thumbnails are also downloaded in background. If any post-processing tasks are configured, they will run in background after *Get Movie Info* is done. This may take some time, depending on the configured script; for slow operations, a spinner will show up in the lower-right corner indicating the number of background tasks still pending.
 
@@ -279,7 +279,7 @@ Press *"Save to JRiver"* once you are satisfied with the changes. Note that this
 
 PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **MCRatings**. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.
 
-When an updated Poster is saved to JRiver it's possible that JRiver will continue to display the previous poster as the movie thumbnail (and as a consequence, **MCRatings** will also still display the old poster in its' own Poster Tooltip). This is because JRiver doesn't always automatically rebuild its thumbnail cache, so it still displays the previous one. To force it to display the correct poster, please right click on the Movie in JRiver and select *Cover Art -> Rebuild Thumbnail*.
+When an updated Poster is saved to JRiver it's possible that JRiver will continue to display the previous poster as the movie thumbnail (and as a consequence, **MCRatings** will also still display the old poster in its own Poster Tooltip). This is because JRiver doesn't always automatically rebuild its thumbnail cache, so it still displays the previous one. To force it to display the correct poster, please right click on the Movie in JRiver and select *Cover Art -> Rebuild Thumbnail*.
 
 <br>
 
@@ -366,7 +366,7 @@ On the context menu, accessible through **right click** over the grid, you'll fi
 * Revert changes to field / column / current row / selected row(s)
 * Revert ALL changes (discard - similar to reloading the playlist)
 * copy/paste a field value (you can only paste values on yellow columns)
-* Save an URL shortcut on the movie folder pointing to its' IMDb page
+* Save an URL shortcut on the movie folder pointing to its IMDb page
 * Poster operations:
   * Transfer to Poster Folder - copies the movie Poster from the Common Poster folder (defined in Settings) to the Movie folder (where the actual movie file is). JRiver is updated **immediately** with the new Poster path.
   * Transfer to Movie Folder - copies the movie Poster from the Movie folder (where the actual movie file is) to the Common Poster folder (defined in Settings). JRiver is updated **immediately** with the new Poster path.
