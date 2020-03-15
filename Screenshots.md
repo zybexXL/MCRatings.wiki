@@ -1,3 +1,6 @@
+<br>
+
+*Click on each screenshot to open a larger version*
 
 ## Main UI
 
