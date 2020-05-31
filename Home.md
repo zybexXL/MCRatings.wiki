@@ -1,14 +1,14 @@
-# MCRatings User Guide
+# ZRatings User Guide
 
 <img align="right" src="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MCRatings.png"><p>
-*Note: MCRatings was previously called JRatings*
+*Note: ZRatings was previously called MCRatings*
 
 [Features](#Features)<br>
 [Requirements](#Requirements)<br>
 [Installation and updates](#Installation-and-updates)<br>
 [Quick Start](#Quick-Start)<br>
 [Configuration](#Configuration)<br>
-[How to use MCRatings](#How-to-use-MCRatings)<br>
+[How to use ZRatings](#How-to-use-ZRatings)<br>
 [The Poster Browser](#The-Poster-Browser)<br>
 [UI elements](#UI-elements)<br>
 [Keyboard and mouse shortcuts](#keyboard-and-mouse-shortcuts)<br>
@@ -20,9 +20,9 @@
 
 ## Features
 
-**MCRatings** is a companion tool for JRiver Media Center to help tag a movie collection. It retrieves IMDb, TMDb, Metacritic and Rotten Tomatoes movie ratings, along with other movie metadata such as Actors, Director, Studios, Tagline, etc from Open Movie Database (OMDb) and The Movie Database (TMdB). You can decide what changes to keep/skip, and which JRiver fields to update.
+**ZRatings** is a companion tool for JRiver Media Center to help tag a movie collection. It retrieves IMDb, TMDb, Metacritic and Rotten Tomatoes movie ratings, along with other movie metadata such as Actors, Director, Studios, Tagline, etc from Open Movie Database (OMDb) and The Movie Database (TMdB). You can decide what changes to keep/skip, and which JRiver fields to update.
 
-This is what **MCRatings** can do for you:
+This is what **ZRatings** can do for you:
 
 - Get movie metadata including IMDb Rating, TMDb, Rotten Tomatoes, Metacritic scores ...
 - ... Actors, Director, Writers, Awards, Plot, Tagline, Trailer, Website... and a few more!
@@ -44,17 +44,17 @@ This is what **MCRatings** can do for you:
 - OMDb API key (free or otherwise) - get it from [here](http://www.omdbapi.com/apikey.aspx)
 - TMDb API key (free) - get it from [here](http://www.themoviedb.org/settings/api) (you may need to register a TMDb account first)
 
-**MCRatings** was developed and tested alongside JRiver MC 24, 25 and 26 on Windows 10.
+**ZRatings** was developed and tested alongside JRiver MC 24, 25 and 26 on Windows 10.
 
-JRiver does not need to be running when you start **MCRatings**. If it's not running **MCRatings** will start it (as a hidden process). For practical purposes we recommend you run both applications simultaneously.
+JRiver does not need to be running when you start **ZRatings**. If it's not running **ZRatings** will start it (as a hidden process). For practical purposes we recommend you run both applications simultaneously.
 
 <br>
 
 ## Installation and updates  
 
-**MCRatings** does not have an installer - just download the latest release and run it directly. You can copy the executable to any folder and create a shortcut to it on your desktop, or just pin it to the Taskbar.
+**ZRatings** does not have an installer - just download the latest release and run it directly. You can copy the executable to any folder and create a shortcut to it on your desktop, or just pin it to the Taskbar.
 
-**MCRatings** will automatically check for new versions at startup and notify you if a new release is available. To update to the latest version, open the About window (big "**?**" on the lower right) and press the "Update" button. It's a quick and seamless process and you'll be running the new version in no time.  
+**ZRatings** will automatically check for new versions at startup and notify you if a new release is available. To update to the latest version, open the About window (big "**?**" on the lower right) and press the "Update" button. It's a quick and seamless process and you'll be running the new version in no time.  
 
 <br>
 
@@ -62,8 +62,8 @@ JRiver does not need to be running when you start **MCRatings**. If it's not run
 
 1. Backup your JRiver library.
 2. Go back to step 1 and really do it this time.  
-3. Start MCRatings - at first run time, the [Settings UI](#Configuration) will automatically open
-   * Check the MCRatings<->JRiver field mapping. For any fields marked RED you need to *either*:
+3. Start **ZRatings** - at first run time, the [Settings UI](#Configuration) will automatically open
+   * Check the ZRatings<->JRiver field mapping. For any fields marked RED you need to *either*:
      * create the missing fields in JRiver (with type = string)
      * disable them if you are not interested in the information they provide.  
    * Register for an [OMDb Key](http://www.omdbapi.com/apikey.aspx) and enter it on *"OMDb API Keys"*
@@ -78,7 +78,7 @@ JRiver does not need to be running when you start **MCRatings**. If it's not run
 
 ## Configuration 
 
-The Settings panel allows you to control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can enable/disable each field individually and specify if overwrite is allowed on each field. Other configuration settings for **MCRatings** can also be found here.
+The Settings panel allows you to control which metadata fields you want to use and what are the corresponding JRiver fields where the info should go. You can enable/disable each field individually and specify if overwrite is allowed on each field. Other configuration settings for **ZRatings** can also be found here.
 
 <br>
 
@@ -106,7 +106,7 @@ Here you can control which metadata fields you want to use and what are the corr
 
 <IMG SRC="https://github.com/zybexXL/MCRatings/blob/master/Screenshots/Settings2.png" width="500px" ALIGN="right">
 
-The table shows one-to-one mapping between **MCRatings** fields (as they appear on the main app window) and JRiver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **MCRatings** data so that you can preserve both the native JRiver info and the new **MCRatings** data. For some fields which are available on both TMDb and OMDb, you can chose your preferred datasource.
+The table shows one-to-one mapping between **ZRatings** fields (as they appear on the main app window) and JRiver DB fields. Confirm that the field names in the yellow column are the ones you want to have on your JRiver DB. If you prefer you can specify alternate field names for **ZRatings** data so that you can preserve both the native JRiver info and the new **ZRatings** data. For some fields which are available on both TMDb and OMDb, you can chose your preferred datasource.
 
 If a given field name is RED, it means that it doesn't exist in JRiver. You have three options to handle this issue:
 - Specify a different field name (one that already exists in JRiver)
@@ -165,9 +165,9 @@ Additional options that don't really fit in the other settings tabs :)
 
 **Use "webmedia://" for trailer URLs** - Select this option to use JRiver's URL format for trailer videos, instead of the standard http:// format. With *webMedia* you can then play the trailer directly on JRiver's Theater View. With regular *http* URLs, you can create a toolbar link to play the trailer on a browser.
 
-**Fast playlist loading** - Check this option to make **MCRatings** start faster. When checked, **MCRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a side-effect, the playlist drop-down will not show the number of movies for each playlist.
+**Fast playlist loading** - Check this option to make **ZRatings** start faster. When checked, **ZRatings** will only read the names of playlists from JRiver and will not check each playlist to determine the number of movies. As a side-effect, the playlist drop-down will not show the number of movies for each playlist.
 
-**Start maximized** - Starts **MCRatings** on a maximized window (full screen).
+**Start maximized** - Starts **ZRatings** on a maximized window (full screen).
 
 <br>
 
@@ -201,27 +201,27 @@ Click on each color item to select a new color. Some items will change only the 
 
 <br>
 
-## How to use MCRatings
+## How to use ZRatings
 
-When starting **MCRatings** for the first time, the [Configuration](#Configuration) UI will automatically open. After configuring which JRiver fields to use and getting an [OMDb API Key](http://www.omdbapi.com/apikey.aspx) and a [TMDb API Key](http://www.themoviedb.org/settings/api), you're ready to start using **MCRatings**.
+When starting **ZRatings** for the first time, the [Configuration](#Configuration) UI will automatically open. After configuring which JRiver fields to use and getting an [OMDb API Key](http://www.omdbapi.com/apikey.aspx) and a [TMDb API Key](http://www.themoviedb.org/settings/api), you're ready to start using **ZRatings**.
 
-On the top left of **MCRatings'** window you can see a drop-down selector with a list of your JRiver Playlists. Only playlists containing Movies are shown, i.e., only files tagged as *[Media Sub Type = Movie]* will be loaded.
+On the top left of **ZRatings'** window you can see a drop-down selector with a list of your JRiver Playlists. Only playlists containing Movies are shown, i.e., only files tagged as *[Media Sub Type = Movie]* will be loaded.
 
-Select a playlist from the list and load it. **MCRatings** will fill in the table with the current movie information from JRiver.
+Select a playlist from the list and load it. **ZRatings** will fill in the table with the current movie information from JRiver.
 
 <br>
 
 ### The yellow columns
 
 These columns with yellow background are special as they can be manually edited:
-- **File Title** and **FYear** (File Year) are values that **MCRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb/TMDb.
-- **IMDbID** is editable but is also mapped to a JRiver DB field. You can change it manually to force **MCRatings** to get a specific movie info for the given movie.
+- **File Title** and **FYear** (File Year) are values that **ZRatings** extracts from the movie filename and path, performing some cleanup to try to get accurate names. Depending on how you name your files, these values may be 100% accurate or may be completely useless. These two columns **do NOT** map to any JRiver field, they are used to help find a movie on OMDb/TMDb.
+- **IMDbID** is editable but is also mapped to a JRiver DB field. You can change it manually to force **ZRatings** to get a specific movie info for the given movie.
 - **Imported** is editable but is also mapped to a JRiver DB field (Imported Date). JRiver does not allow you to change this field, but you can change it here.
 - **Lists** contains the number of Playlists in JRiver that the movie belongs to. While you cannot edit it directly, you can COPY this field from a movie and PASTE on another - this makes the second movie belong to the same playlists as the first one.
 
-When getting movie information from OMDb/TMDb, **MCRatings** will try to find a matching movie:
+When getting movie information from OMDb/TMDb, **ZRatings** will try to find a matching movie:
 - If IMDbID is filled in, it will be used to find a unique match - this is the most accurate option;
-- Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info. **MCRatings** will use either OMDb or TMDb to search for the movie depending on the Preferred setting for the **"IMDB Id"** field in Settings.
+- Otherwise, File Title/FYear will be used to find the most likely match. You can change the File Title/FYear manually to try to get it to successfully fetch the correct movie info. **ZRatings** will use either OMDb or TMDb to search for the movie depending on the Preferred setting for the **"IMDB Id"** field in Settings.
 - If File Title/FYear is completely wrong, you also have the option to use the current JRiver Title/Year by checking the *"Use JRiver Title/Year"* checkbox.
 - In the worst case, where a search by movie title and year does not return success you can just manually enter the correct IMDb ID.
 
@@ -244,11 +244,11 @@ You can select which movies to process before clicking on *"Get Movie Info"*. If
 
 ### Updating and reviewing movie info
 
-After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb/TMDb and get the info. **MCRatings** caches query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
+After selecting rows, you're now ready to go! Click on *"Get Movie Info"* to connect to OMDb/TMDb and get the info. **ZRatings** caches query results for a few days to reduce server load, improve response time, and prevent rapid key exhaustion. This means you can revert changes and re-fetch multiple times with no penalty.
 
 [![GetMovieInfo](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/GetMovieInfo.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/GetMovieInfo.png)
 
-**MCRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings) then the Poster cell will also be updated with the new Poster info. **MCRatings** will only suggest a new poster if its resolution is greater than the current poster resolution.
+**ZRatings** will update each selected movie with the information fetched from OMDb/TMDb according to field Preference. If Poster Support is enabled in Settings, then poster information is also loaded from TMDb, and if a better poster is found than the one currently in JRiver (using the criteria defined in Settings) then the Poster cell will also be updated with the new Poster info. **ZRatings** will only suggest a new poster if its resolution is greater than the current poster resolution.
 
 If enabled, Cast and Crew thumbnails are also downloaded in background. If any post-processing tasks are configured, they will run in background after *Get Movie Info* is done. This may take some time, depending on the configured script; for slow operations, a spinner will show up in the lower-right corner indicating the number of background tasks still pending.
 
@@ -259,7 +259,7 @@ Cell colors will be updated to highlight any changes (colors can be personalized
 - green text indicates that the current value is the same as returned from OMDb/TMDb (confirmed)
 - blue text indicates that both OMDB and TMDb returned a blank value, but the field already contains some text (unconfirmed)
 - fields which are disabled in settings will not get any update
-- individual cells can be locked using the context menu; a locked cell is displayed in red, and will never be overwritten with a new value. Use can use cell locking to preserve a given value that you know is right, or to keep your current Poster for a movie without having MCRatings suggest a new one each time you refresh.
+- individual cells can be locked using the context menu; a locked cell is displayed in red, and will never be overwritten with a new value. Use can use cell locking to preserve a given value that you know is right, or to keep your current Poster for a movie without having **ZRatings** suggest a new one each time you refresh.
 
 Fields with *"overwrite"* disabled in Settings will only get new values; existing values are preserved. if you uncheck the master *"Allow overwrite"* checkbox on the main window, no field value will be overwritten (only new values added)
 
@@ -273,13 +273,13 @@ Hover over a field to see its full text value. On orange cells (changed), the to
 
 ### Saving updated info to JRiver
 
-You can see on the top right the number of changed movies that will be written to JRiver DB. If you click this *"xx changed movies"* label, **MCRatings** will apply a filter to show only the changed movies.
+You can see on the top right the number of changed movies that will be written to JRiver DB. If you click this *"xx changed movies"* label, **ZRatings** will apply a filter to show only the changed movies.
 
 Press *"Save to JRiver"* once you are satisfied with the changes. Note that this button **does not** require selection of rows; all changed rows will be sent to JRiver.
 
-PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **MCRatings**. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.
+PLEASE BE AWARE that within JRiver there are operations such as *"Get Movie & TV Info"* that can overwrite the data you just saved through **ZRatings**. BE CAREFUL when using *"Get Movie & TV Info"* and check if you wish to use or not options such as *"Use Information"* and *"Overwrite"* in single and batch processing mode.
 
-When an updated Poster is saved to JRiver it's possible that JRiver will continue to display the previous poster as the movie thumbnail (and as a consequence, **MCRatings** will also still display the old poster in its own Poster Tooltip). This is because JRiver doesn't always automatically rebuild its thumbnail cache, so it still displays the previous one. To force it to display the correct poster, please right click on the Movie in JRiver and select *Cover Art -> Rebuild Thumbnail*.
+When an updated Poster is saved to JRiver it's possible that JRiver will continue to display the previous poster as the movie thumbnail (and as a consequence, **ZRatings** will also still display the old poster in its own Poster Tooltip). This is because JRiver doesn't always automatically rebuild its thumbnail cache, so it still displays the previous one. To force it to display the correct poster, please right click on the Movie in JRiver and select *Cover Art -> Rebuild Thumbnail*.
 
 <br>
 
@@ -298,7 +298,7 @@ The left side of the Poster Browser shows the current Movie Poster. If the optio
 
 The right side initially shows all available posters as thumbnails; you can click on a thumbnail to open a larger version of the poster and compare it with the current poster on the left side. SHIFT+Click on a poster or thumbnail on the right side opens the original full-size poster from TMDb in an external browser. 
 
-You can select your preferred poster by using the *select* links under each thumbnail, or by using the *Select/Select&Lock* toolbar buttons. The selected poster will be now shown on the Poster Tooltip on the main grid, and will be sent to JRiver when you click *Save to Jriver*. Note that you might need to do "*Rebuild Thumbnails*" in JRiver to have it display the correct thumbnail for the updated poster, as JRiver sometimes doesn't automatically refresh the thumbnail. If this happens, **MCRatings** will also display the wrong/previous poster in its own Poster Tooltip, as that is the information provided by JRiver. After doing "*Rebuild Thumbnails*", the correct poster/thumbnail will show up.
+You can select your preferred poster by using the *select* links under each thumbnail, or by using the *Select/Select&Lock* toolbar buttons. The selected poster will be now shown on the Poster Tooltip on the main grid, and will be sent to JRiver when you click *Save to Jriver*. Note that you might need to do "*Rebuild Thumbnails*" in JRiver to have it display the correct thumbnail for the updated poster, as JRiver sometimes doesn't automatically refresh the thumbnail. If this happens, **ZRatings** will also display the wrong/previous poster in its own Poster Tooltip, as that is the information provided by JRiver. After doing "*Rebuild Thumbnails*", the correct poster/thumbnail will show up.
 
 ### The toolbar
 
@@ -326,7 +326,7 @@ As a bonus, you can click on the **Oscar** button (top-right corner) to toggle t
 
 [![MainUI](https://github.com/zybexXL/MCRatings/blob/master/Screenshots/MainUI2.png)](https://github.com/zybexXL/MCRatings/raw/master/Screenshots/MainUI2.png)
 
-Here's a list of elements on **MCRatings** main window and their function, from top left to bottom right:
+Here's a list of elements on **ZRatings** main window and their function, from top left to bottom right:
 
 UI Element | Description
 --- | ---
@@ -379,7 +379,7 @@ On the context menu, accessible through **right click** over the grid, you'll fi
   * IMDb page, in browser
   * TMDb page, in browser
   * Movie trailer, in browser - youtube, usually
-  * Statistics info for **MCRatings** usage
+  * Statistics info for **ZRatings** usage
 
 <br>
 
