@@ -1,1 +1,1 @@
-MCRatings - Movie Ratings for JRiver
+ZRatings - Movie Ratings for JRiver
